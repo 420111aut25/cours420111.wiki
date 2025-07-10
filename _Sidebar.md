@@ -12,8 +12,8 @@
 <details>
     <summary>Variable et types</summary>
 
-- [Variables]()
-- [Types primitifs](variables)
+- [Variables](variables)
+- [Types primitifs]()
     - [Entiers]()
     - [Flottants]()
     - [Charactères]()
