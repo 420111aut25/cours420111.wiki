@@ -13,7 +13,7 @@
     <summary>Variable et types</summary>
 
 - [Variables](variables)
-- [Types primitifs]()
+- [Types primitifs](typeprimitifs)
     - [Entiers]()
     - [Flottants]()
     - [Charactères]()
