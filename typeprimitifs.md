@@ -12,6 +12,56 @@ Les types **primitifs** sont les **briques de base** de tout programme Java. Ils
 
 ![Types primitifs](annexe/img/variables/dimType.png)
 
+
+---
+
+## 🎁 Pourquoi différents types de "boîtes" ?
+
+En Java (et dans la plupart des langages), il existe plusieurs types de variables — ou "boîtes" — pour **deux raisons principales** :
+
+### 🧬 1. L'encodage est différent selon le contenu
+
+Un **nombre entier** (`int`, `long`, etc.) et un **nombre à virgule** (`float`, `double`) sont encodés **différemment en mémoire**.
+
+* Par exemple, un `int` **ne peut pas stocker de virgule**, car son encodage ne prévoit que des nombres entiers.
+* Un `float` ou un `double`, eux, utilisent un encodage spécial (norme IEEE 754) pour **stocker les parties entière et décimale**.
+
+👉 Tu ne peux donc pas mettre un **nombre à virgule** dans une boîte faite pour des **entiers** — ça reviendrait à mettre de la soupe dans une boîte avec des trous : ça ne marche pas 😄.
+
+---
+
+### 📦 2. La taille de la boîte varie selon les besoins
+
+Chaque type occupe une **taille différente en mémoire** (1, 2, 4 ou 8 octets). C’est important car :
+
+* Plus la boîte est **grosse**, plus elle prend de place 🏋️‍♂️
+* Plus elle est **petite**, plus tu peux en stocker dans la mémoire 🪶
+
+---
+
+### 💡 Un exemple simple
+
+Imaginons que tu disposes de **128 bits de mémoire**.
+
+Voici quelques façons de les remplir :
+
+| Combinaison                                               | Total utilisé |
+| --------------------------------------------------------- | ------------- |
+| 2 `long` (2 × 64 bits)                                    | 128 bits      |
+| 1 `long` (64) + 2 `int` (2 × 32)                          | 128 bits      |
+| 3 `int` (3 × 32) + 1 `short` (16) + 16 `boolean` (16 × 1) | 128 bits      |
+
+Tu choisis donc le type selon :
+
+* 🧠 Ce que tu veux **représenter**
+* 💾 Et **l’espace mémoire** que tu veux ou peux utiliser
+
+---
+
+
+
+
+
 1. **Nombres entiers** :
 
    * `byte`, `short`, `int`, `long`
@@ -106,6 +156,7 @@ Un `boolean` est un type logique qui représente **vrai ou faux**, souvent utili
 ---
 
 ## 🧪 Exercices
+
 
 
 # Exo_1
