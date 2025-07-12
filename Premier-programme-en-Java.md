@@ -1,4 +1,4 @@
-# 🖥️ Premier programme en Java
+# ☕  Premier programme en Java
 Bien avant de créer notre premier programme. Il est important de comprendre que le code Java doit se trouver dans un fichier dont le nom de termine par .java. On dit donc que l'extension du fichier est .java.
 #### Créez un fichier java et nommez-le Main.java
 #### Ensuite, tapez le code suivant à dans le fichier Main.java
@@ -10,7 +10,7 @@ public class Main {
   }
 }
 ```
-### Que signifie les différentes lignes de ce code?
+### Classe
 * En Java, chaque ligne de code qui s’exécute doit se trouver à l’intérieur d’une classe.
     + _On reviendra sur la notion de classe un peu plus tard. Pour l'instant, il faut se rappeler c'est qu'on doit toujours avoir une classe en Java_
     + C'est ce qu'on fait à la première ligne en écrivant: `public class Main`
