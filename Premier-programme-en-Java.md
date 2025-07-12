@@ -30,7 +30,5 @@ _NB: Pour l'instant, ne t'inquiète pas encore pour les autres mots clés se tro
 * Le message doit se trouver à l'intérieur des parenthèses de `println()` et le message doit aussi être entouré des guillements doubles: `"Hello World"`
 
 # 📌 Remarques importantes sur la syntaxe en Java
-* 🧩 Les accolades {} servent à délimiter un bloc de code.
-Par exemple, elles indiquent où une classe ou une méthode commence et où elle se termine.
-* 🔚 Chaque instruction (ligne de code) doit se terminer par un point-virgule ;.
-C’est obligatoire, sinon tu auras une erreur lors de la compilation.
+* 🧩 Les accolades `{}` servent à délimiter un bloc de code. Par exemple, elles indiquent où une classe ou une méthode commence et où elle se termine.
+* 🔚 Chaque instruction (ligne de code) doit se terminer par un point-virgule `;`. C’est obligatoire, sinon tu auras une erreur lors de la compilation.
