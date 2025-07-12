@@ -14,3 +14,11 @@
 * Java est assez facile à apprendre, surtout pour les débutants, et il est agréable à utiliser.
 * Si vous connaissez déjà un peu C++ ou C#, passer à Java est simple, et l’inverse aussi. Il facilite donc la transition pour les développeurs entre ces langages
 * Comme Java est un langage orienté objet, il permet d’écrire du code bien organisé et réutilisable, ce qui facilite la création de programmes.
+* Il peut être utilisé pour
+* * créer des applications mobiles, surtout sur les téléphones Android ;
+* * développer des logiciels pour ordinateur (Windows, Mac, etc.) ;
+* * concevoir des applications web, comme les sites internet interactifs ;
+* * mettre en place des serveurs web et des serveurs d'applications ;
+* * programmer des jeux vidéo ;
+* * se connecter à des bases de données pour lire ou sauvegarder des informations ;
+* * et bien d'autres choses encore !
