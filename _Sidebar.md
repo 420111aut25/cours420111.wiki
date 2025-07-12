@@ -4,7 +4,7 @@
 <details>
     <summary>Intro</summary>
 
-- [Java](https://github.com/420111aut25/cours420111/wiki/Introduction-%C3%A0-Java))
+- [Java](https://github.com/420111aut25/cours420111/wiki/Introduction-%C3%A0-Java)
 - [Syntaxe, vocabulaire et normes]()
 
 </details>
