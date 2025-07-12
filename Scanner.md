@@ -1,0 +1,1 @@
+🍥 [Lien vers la classe Scanner de l'API Java](https://docs.oracle.com/en/java/javase/19/docs/api/java.base/java/util/Scanner.html)

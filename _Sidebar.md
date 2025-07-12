@@ -4,7 +4,7 @@
 <details>
     <summary>Intro</summary>
 
-- [Java](https://github.com/420111aut25/cours420111/wiki/Introduction-%C3%A0-Java)
+- [Java](Introduction-%C3%A0-Java)
 - [Syntaxe, vocabulaire et normes]()
     - [Commentaires]()
 </details>
@@ -13,10 +13,11 @@
     <summary>Variable et types</summary>
 
 - [Variables](variables)
-    - [Constantes]()
-    - [Locales vs d'instances]()
+    - [Constantes](constantes)
+    - [Locales vs d'instances](localeVSInstances)
 - [Types primitifs](typeprimitifs)
-- [String]()
+- [String](String)
+    - [Méthodes de String](MethodesString)
 
 
 
@@ -41,6 +42,14 @@
 </details>
 
 <details>
+    <summary>Structures de contrôles</summary>
+
+- [Conditionnelles]()
+- [Boucle]()
+
+</details>
+
+<details>
     <summary>Entrées utilisateur</summary>
 
 - []()
@@ -56,13 +65,7 @@
 - []()
 </details>
 
-<details>
-    <summary>Structures de contrôles</summary>
 
-- [Conditionnelles]()
-- [Boucle]
-
-</details>
 
 <details>
     <summary>Fonctions</summary>
