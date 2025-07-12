@@ -38,13 +38,15 @@ System.out.println(var1); // affiche 42
 Quand on écrit `int var1 = 42;`, on fait deux choses :
 
 * ✅ **Déclaration** (on dit que `var1` existe et qu’elle est de type `int`)
-* ✅ **Initialisation** (on lui donne la valeur `42`)
+* ✅ **Initialisation** (on lui donne la valeur `42`) -> L'initialisation c'est la `première` attribution d'une valeur à une variable. C'est ce qui rend une variable déclarée utilisable.
 
-Mais on peut aussi **déclarer d’abord**, et **instancier plus tard** :
+Mais on peut aussi **déclarer d’abord**, et **initialiser plus tard** :
 
 ```java
+//Déclaration
 int var1;
 
+//initialisation
 var1 = 3;
 
 System.out.println(var1); // affiche 3

@@ -6,7 +6,7 @@
 En Java, les types de données sont divisés en deux grandes familles :
 
 * 🧱 **Les types primitifs** (8 types)
-* 🧩 **Les objets** (classes comme `String`, `Scanner`, etc.)
+* 🧩 **Les types références** (classes comme `String`, `Scanner`, etc.)
 
 Les types **primitifs** sont les **briques de base** de tout programme Java. Ils permettent de représenter les informations simples : **nombres, caractères, booléens**.
 
@@ -128,6 +128,7 @@ Le type `char` représente **un seul caractère Unicode** (lettre, symbole, emoj
 
 ```java
 char emoji = '💡';
+char lettre = 'f';
 ```
 
 ---
@@ -142,6 +143,10 @@ Un `boolean` est un type logique qui représente **vrai ou faux**, souvent utili
 
 💬 Très utile pour représenter des états binaires : activé/désactivé, visible/caché, connecté/non connecté...
 
+```java
+char estPret = true;
+char estFini = false;
+```
 ---
 
 ## ✨ Récap visuel

@@ -1,24 +1,23 @@
 ### Chapitres
-[Accueil](/mfournier88/420210/wiki/Home)
+[Accueil](Home)
 
 <details>
     <summary>Intro</summary>
 
 - [Java]()
 - [Syntaxe, vocabulaire et normes]()
-
+    - [Commentaires]()
 </details>
 
 <details>
     <summary>Variable et types</summary>
 
 - [Variables](variables)
+    - [Constantes]()
+    - [Locales vs d'instances]()
 - [Types primitifs](typeprimitifs)
-    - [Entiers]()
-    - [Flottants]()
-    - [Charactères]()
-    - [Booléens]()
 - [String]()
+
 
 
 </details>
@@ -42,6 +41,22 @@
 </details>
 
 <details>
+    <summary>Entrées utilisateur</summary>
+
+- []()
+- []()
+- []()
+</details>
+
+<details>
+    <summary>Conversions de types</summary>
+
+- []()
+- []()
+- []()
+</details>
+
+<details>
     <summary>Structures de contrôles</summary>
 
 - [Conditionnelles]()
@@ -55,8 +70,6 @@
 - []()
 - []()
 - []()
-
-
 
 
 </details>
