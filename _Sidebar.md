@@ -4,7 +4,7 @@
 <details>
     <summary>Intro</summary>
 
-- [Java](Introduction-%C3%A0-Java)
+- [Java](Introduction-à-Java)
 - [Premier programme en Java](Premier-programme-en-Java)
 - [Syntaxe, vocabulaire et normes]()
     - [Commentaires]()
