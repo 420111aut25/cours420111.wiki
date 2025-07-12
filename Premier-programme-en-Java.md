@@ -28,3 +28,4 @@ _NB: Pour l'instant, ne t'inquiète pas encore pour les autres mots clés se tro
 * Cela permet d’écrire un message dans la console quand le programme s’exécute.
 * Ne t’inquiète pas trop pour le moment de comment fonctionnent exactement `System`, `out `et `println()`. Pour l’instant, retiens simplement que tu dois les utiliser ensemble `System.out.println()` pour afficher un message à l’écran.
 * Le message doit se trouver à l'intérieur des parenthèses de `println()` et le message doit aussi être entouré des guillements doubles: `"Hello World"`
+
