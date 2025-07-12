@@ -16,6 +16,6 @@ public class Main {
     + C'est ce qu'on fait à la première ligne en écrivant: `public class Main`
     + Le nom de la classe doit toujours commencer par une lettre majuscule (selon les standards). Dans l’exemple qu’on utilise souvent pour commencer, la classe s’appelle Main.
     + Quand tu enregistres ton fichier, le nom du fichier doit être exactement le même que le nom de la classe, avec .java à la fin. Donc si ta classe s'appelle Main, ton fichier doit s'appeler Main.java.
-    + `public` est un modification d'accès qui veut tout simplement dire que ta classe peut être accédée à partir d'une autre classe. _Cette notion sera couverte dans votre 2e cours de Java_
+    + `public` est un modificateur d'accès qui veut tout simplement dire que ta classe peut être accédée à partir d'une autre classe. _Cette notion sera couverte dans votre 2e cours de Java_
 
 * 
