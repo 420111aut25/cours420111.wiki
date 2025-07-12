@@ -1,6 +1,4 @@
-# ☕ 
-<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/c091a6be-9792-4dc3-8da1-ad0ceb7200a0" />
- Premier programme en Java
+# ☕ Premier programme en Java
 Bien avant de créer notre premier programme. Il est important de comprendre que le code Java doit se trouver dans un fichier dont le nom de termine par .java. On dit donc que l'extension du fichier est .java.
 #### Créez un fichier java et nommez-le Main.java
 #### Ensuite, tapez le code suivant à dans le fichier Main.java
