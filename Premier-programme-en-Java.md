@@ -10,10 +10,12 @@ public class Main {
   }
 }
 ```
-### Que Signifie les différentes lignes de ce code?
+### Que signifie les différentes lignes de ce code?
 * En Java, chaque ligne de code qui s’exécute doit se trouver à l’intérieur d’une classe.
     + _On reviendra sur la notion de classe un peu plus tard. Pour l'instant, il faut se rappeler c'est qu'on doit toujours avoir une classe en Java_
     + C'est ce qu'on fait à la première ligne en écrivant: `public class Main`
-* Le nom de la classe doit toujours commencer par une lettre majuscule (selon les standards). Dans l’exemple qu’on utilise souvent pour commencer, la classe s’appelle Main.
-* Quand tu enregistres ton fichier, le nom du fichier doit être exactement le même que le nom de la classe, avec .java à la fin.
-    + Donc si ta classe s'appelle Main, ton fichier doit s'appeler Main.java.
+    + Le nom de la classe doit toujours commencer par une lettre majuscule (selon les standards). Dans l’exemple qu’on utilise souvent pour commencer, la classe s’appelle Main.
+    + Quand tu enregistres ton fichier, le nom du fichier doit être exactement le même que le nom de la classe, avec .java à la fin. Donc si ta classe s'appelle Main, ton fichier doit s'appeler Main.java.
+    + `public` est un modification d'accès qui veut tout simplement dire que ta classe peut être accédée à partir d'une autre classe. _Cette notion sera couverte dans votre 2e cours de Java_
+
+* 
