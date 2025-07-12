@@ -1,1 +1,1 @@
-####  &copy; `2025 Maxime Fournier` 
+####  &copy; `2025 Maxime Fournier et Samuel Fostiné` 
