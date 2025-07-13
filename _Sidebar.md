@@ -31,6 +31,7 @@
     - [Modulo 👻](Modulo)
 - [Comparaisons](opérateursDeComparaison)
 - [Logiques](opérateursLogiques)
+- [Ordre de Priorité](ordrePriorite)
 
 
 </details>

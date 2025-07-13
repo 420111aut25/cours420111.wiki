@@ -1,4 +1,3 @@
-Voici une section de notes de cours sur **les opérateurs arithmétiques** en Java, dans le même style que ta page exemple :
 
 ---
 

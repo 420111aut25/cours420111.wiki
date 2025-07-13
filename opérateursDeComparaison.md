@@ -1,7 +1,7 @@
 
 ---
 
-# 🧯 Les opérateurs de comparaison en Java
+# 🍯 Les opérateurs de comparaison en Java
 
 Les **opérateurs de comparaison** permettent de **comparer deux valeurs** pour savoir si elles sont **égales**, **différentes**, **plus grandes**, etc.
 
@@ -113,7 +113,7 @@ boolean test3 = a > b;       // false
 
 ---
 
-## 🎯 Astuce pédagogique
+## 🎯 Astuce
 
 💡 En Java, toute comparaison renvoie un `boolean`, ce qui permet de l’utiliser directement dans une condition :
 
