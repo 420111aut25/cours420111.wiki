@@ -10,8 +10,8 @@ D'abord, vous devez vous assurez que Java est bien installé sur votre ordinateu
 * Navigue vers le dossier où se trouve votre fichier Main.java
 * D'abord, exécute la commande `javac Main.java`. Ceci va générer un fichier Main.class
 * Par la suite, exécute la commande `java Main`. Tu devrais voir le message `Hello World` dans l'invite de commandes.
-NB: Parfois, il est nécessaire de mettre `-cp .` quand on exécute le fichier Main.class pour spécifier le chemin de la classe à Java. 
-Exemple: `java -cp . Main`. On dit à Java que le chemin de la classe à exécuter est le dossier courant.
+_NB: Parfois, il est nécessaire de mettre `-cp .` quand on exécute le fichier Main.class pour spécifier le chemin de la classe à Java. _
+_Exemple: `java -cp . Main`. On dit à Java que le chemin de la classe à exécuter est le dossier courant._
 
 En utilisant l'ordinateur de l'école, Java et Javac devraient être se trouver sur le chemin, c'est-à-dire dans la variable `PATH `des variables d'environnement. Mais il se peut que pour certaines personnes, ce ne soit pas le cas. Malheureusement, on n'a pas l'autorisation pour modifier les variables d'environnement des ordinateurs de l'école. Dans ce cas, on va compiler avec le chemin complet où se trouve Java sur L'ordinateur.
 Par exemple, si java se trouve dans `C:\Program Files\Java Development Kit\21\bin`.
