@@ -1,4 +1,4 @@
-# Exécution du code
+# 🛠️ Exécution du code
 D'abord, vous devez vous assurez que Java est bien installé sur votre ordinateur
 * Ouvre une invite de commandes (cmd) sous Windows (Terminal sous Mac/Linux).
 * Tape la commande `java -version`. Cette commande devrait vous dire la version de Java qui est installé sur votre ordinateur
