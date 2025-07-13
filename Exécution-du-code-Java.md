@@ -10,6 +10,7 @@ D'abord, vous devez vous assurez que Java est bien installé sur votre ordinateu
 * Navigue vers le dossier où se trouve votre fichier Main.java
 * D'abord, exécute la commande `javac Main.java`. Ceci va générer un fichier Main.class
 * Par la suite, exécute la commande `java Main`. Tu devrais voir le message `Hello World` dans l'invite de commandes.
+
 _NB: Parfois, il est nécessaire de mettre `-cp .` quand on exécute le fichier Main.class pour spécifier le chemin de la classe à Java. _
 _Exemple: `java -cp . Main`. On dit à Java que le chemin de la classe à exécuter est le dossier courant._
 
