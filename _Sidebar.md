@@ -27,9 +27,10 @@
 <details>
     <summary>Opérateurs</summary>
 
-- [Arithmétiques]()
-- [Comparaisons]()
-- [Logiques]()
+- [Arithmétiques](opérateursArithmétique)
+    - [Modulo 👻](Modulo)
+- [Comparaisons](opérateursDeComparaison)
+- [Logiques](opérateursLogiques)
 
 
 </details>
