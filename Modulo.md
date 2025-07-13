@@ -42,9 +42,9 @@ où :
 * `r` est le **reste**, c’est ce que **`a % b` retourne**
 * avec la contrainte :
 
-  $$
-  0 \le r < |b|
-  $$
+$$
+0 \le r < |b|
+$$
 
 Donc le **modulo** est ce **reste r** après avoir enlevé autant de fois que possible des multiples de `b`.
 
