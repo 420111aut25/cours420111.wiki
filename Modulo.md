@@ -101,11 +101,11 @@ Le concept de modulo est **fondamental en arithmétique**, mais il est aussi omn
 
 ## 📌 Résumé mathématique
 
-| Terme        | Signification                                                   |   |                                         |
-| ------------ | --------------------------------------------------------------- | - | --------------------------------------- |
-| Division     | Trouver combien de fois `b` entre dans `a`                      |   |                                         |
-| Quotient `q` | Partie entière de la division                                   |   |                                         |
-| Reste `r`    | Ce qu’il reste après avoir soustrait `q × b` à `a`              |   |                                         |
+| Terme        | Signification                                                                                       | 
+| ------------ | ----------------------------------------------------------------------------------------------------| 
+| Division     | Trouver combien de fois `b` entre dans `a`                                                          | 
+| Quotient `q` | Partie entière de la division                                                                       | 
+| Reste `r`    | Ce qu’il reste après avoir soustrait `q × b` à `a`                                                  | 
 | Modulo       | Le reste `r` → toujours entre `0` et `b - 1` en math (Java va donner négatif ou 0 si a est négatif) |
 
 
