@@ -18,7 +18,7 @@
 
 ***
 
-##  Maxime Fournier | Groupe 1 & 2
+##  Maxime Fournier | Samuel Fostiné
 
 |Nom de l'évaluation|Pondération|Date de l'évaluation|
 |:---:|:---:|:---:|
