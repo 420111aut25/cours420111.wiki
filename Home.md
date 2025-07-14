@@ -5,6 +5,7 @@
 ## Plans de cours
 
 :clipboard: Maxime Fournier  : [Plan de cours(TODO)]()
+
 :clipboard: Samuel Fostiné  : [Plan de cours(TODO)]()
 
 
@@ -12,6 +13,7 @@
 
 ## Horaire et disponibilités des enseignants
 :heavy_check_mark: Maxime Fournier  : [Lien vers mon horaire et mes disponibilités(TODO)]()
+
 :heavy_check_mark: Samuel Fostiné  : [Lien vers mon horaire et mes disponibilités(TODO)]()
 
 ***
