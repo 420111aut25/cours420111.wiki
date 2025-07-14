@@ -39,7 +39,8 @@
 <details>
     <summary>Tableaux</summary>
 
-- [Tableaux]()
+- [Tableaux](Tableaux1D)
+- [Matrices](Tableaux2D)
 
 
 </details>
@@ -49,6 +50,16 @@
 
 - [Conditionnelles]()
 - [Boucle]()
+
+</details>
+
+<details>
+    <summary>Fonctions</summary>
+
+- []()
+- []()
+- []()
+
 
 </details>
 
@@ -68,16 +79,14 @@
 - []()
 </details>
 
-
-
 <details>
-    <summary>Fonctions</summary>
+    <summary>Fichier</summary>
 
 - []()
 - []()
 - []()
-
-
 </details>
+
+
 
 
