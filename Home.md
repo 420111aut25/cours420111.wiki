@@ -22,11 +22,11 @@
 
 |Nom de l'évaluation|Pondération|Date de l'évaluation|
 |:---:|:---:|:---:|
-|Laboratoire 1| 5 % |Semaine x|
+|Laboratoire 1| 7.5 % |Semaine x|
 |Laboratoire 2| 7.5 % |Semaine x|
-|Laboratoire 3| 7.5 % |Semaine x|
-|Quiz (entre 12 - 14 quiz) 10 meilleures notes| 10 % |Semaine x|
-|Examen 1| 20 % |Semaine x|
+|Laboratoire 3| 10 % |Semaine x|
+|Quiz (entre 12 ou 13 quiz) 10 meilleures notes| 10 % |Semaine 2 à 14|
+|Examen 1| 15 % |Semaine x|
 |Examen 2| 20 % |Semaine x|
 |Examen Final| 30 % |ESO|
 
