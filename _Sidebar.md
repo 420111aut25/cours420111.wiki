@@ -49,18 +49,36 @@
 <details>
     <summary>Structures de contrôles</summary>
 
-- [Conditionnelles]()
-- [Boucle]()
+- Conditionnelles
+    - [if/else & elseif](if-else-elseif)
+    - [if ternaire](ternaire)
+    - [Switch](Switch)
+    
+- Boucles
+    - [for](For)
+    - [while](While)
+    - [do-while](DoWhile)
+    - [for-each](ForEach)
+    - [Boucles Imbriquées](Imbriquée)
 
+- Instructions de contrôle
+    - [break & continue](BreakContinue)
+
+</details>
+
+<details>
+    <summary>Débogueur</summary>
+
+- [VSCode](Debug)
 </details>
 
 <details>
     <summary>Fonctions</summary>
 
-- []()
-- []()
-- []()
-
+- [Fonctions](Fonciton)
+- [Return](Return)
+- [Portée des variables](StaticVInstances)
+- [Paramètres](Paramètres)
 
 </details>
 
@@ -87,7 +105,6 @@
 - []()
 - []()
 </details>
-
 
 
 
