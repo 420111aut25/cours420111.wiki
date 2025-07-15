@@ -85,25 +85,24 @@
 <details>
     <summary>Entrées utilisateur</summary>
 
-- []()
-- []()
-- []()
+- [Scanner](Scanner)
+
 </details>
 
 <details>
     <summary>Conversions de types</summary>
 
-- []()
-- []()
-- []()
+- [Implicite vs Explicite](ImpliciteVsExplicite)
+- [Boxing](BoxingUnboxing)
+
 </details>
 
 <details>
     <summary>Fichier</summary>
 
-- []()
-- []()
-- []()
+- [Lecture](Lecture)
+- [Écriture](Ecriture)
+
 </details>
 
 
