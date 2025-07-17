@@ -1,7 +1,7 @@
 # ☕ Premier programme en Java
-Bien avant de créer notre premier programme. Il est important de comprendre que le code Java doit se trouver dans un fichier dont le nom de termine par .java. On dit donc que l'extension du fichier est .java.
-* Créez un fichier java et nommez-le Main.java en utilisant notepad++ ou Visual Studio Code
-* Ensuite, tapez le code suivant à dans le fichier Main.java
+Bien avant de créer notre premier programme. Il est important de comprendre que le code Java doit se trouver dans un fichier dont le nom de termine par .java. On dit donc que l'extension du fichier est `.java`.
+* Créez un fichier java et nommez-le `Main.java` en utilisant notepad++ ou Visual Studio Code
+* Ensuite, tapez le code suivant dans le fichier `Main.java`
 _Suggestion: Veuillez prendre le temps de taper le code au lieu de juste le copier_
 ```java 
 public class Main {
