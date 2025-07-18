@@ -16,7 +16,7 @@
 
 - [Variables](variables)
     - [Constantes](constantes)
-    - [Locales vs d'instances](localeVSInstances)
+    - [Locales/d'instances/classes](localeVSInstances)
 - [Types primitifs](typeprimitifs)
 - [String](String)
     - [Méthodes de String](MethodesString)

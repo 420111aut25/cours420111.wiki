@@ -56,5 +56,39 @@ public class ExempleConstantes {
     }
 }
 ```
-
 ---
+
+## 🎯 Exercice 1
+
+🔧 **Consigne** :
+
+1. Déclare une constante nommée `PI` de type `double` avec la valeur `3.1416`.
+2. Affiche la valeur de cette constante avec `System.out.println`.
+3. Ensuite, **essaie** de modifier la valeur de `PI` en `3.14` pour voir ce que Java affiche.
+
+📝 **Exemple attendu à l'écran** si on ne modifie pas la constante :
+
+```
+3.1416
+```
+
+🔍 Tu devrais aussi voir une **erreur de compilation** si tu essaies de modifier la constante.
+
+<details>
+    <summary>Réponse</summary>
+
+```java
+public class ExempleConstante {
+
+    public static void main(String[] args) {
+        final double PI = 3.1416;
+
+        System.out.println(PI);
+
+        // PI = 3.14; // ❌ Erreur : impossible de modifier une constante
+    }
+}
+```
+
+</details>
+

@@ -141,3 +141,66 @@ Même si Java respecte cet ordre, écrire avec **des parenthèses explicites** a
 ```java
 boolean res2 = (!(15 % 4 == 3)) || ((8 / 2 + 1 > 4) && true);
 ```
+
+---
+
+## 🟢 **Exercice 1 – Simple priorité arithmétique + logique**
+
+```java
+boolean ex1 = 5 + 3 * 2 > 10 && !false;
+```
+
+> ✏️ **Question** : Que vaut `ex1` ?
+> Explique étape par étape comme dans les exemples.
+
+---
+
+## 🟡 **Exercice 2 – Parenthèses et inversion logique**
+
+```java
+boolean ex2 = !(6 + 4 / 2 <= 7) || false;
+```
+
+---
+
+## 🟠 **Exercice 3 – Comparaisons croisées et OU logique**
+
+```java
+boolean ex3 = 3 * 3 == 9 || 8 - 3 > 10 && true;
+```
+
+> ✏️ Attention : l’opérateur `&&` est plus prioritaire que `||`. Analyse bien.
+
+---
+
+## 🔴 **Exercice 4 – Plusieurs niveaux de priorité + modulo**
+
+```java
+boolean ex4 = 18 % 5 + 1 == 4 && !(2 * 2 >= 5);
+```
+
+> 🔍 À toi de jouer ! Résous-le à la main (ou à tête).
+
+---
+
+## 🔴 **Exercice 5 – Affectation + expressions mixtes**
+
+```java
+boolean ex5;
+ex5 = (10 - 2 * 3 != 4) || (6 / 3 == 2 && false);
+```
+
+> 🔍 À toi de jouer ! Résous-le à la main (ou à tête).
+
+---
+
+## Exercice 6
+
+```java
+boolean mystere = !(7 + 1 == 8) && (5 * 2 < 11 || false);
+```
+
+> 🔍 À toi de jouer ! Résous-le à la main (ou à tête).
+
+---
+

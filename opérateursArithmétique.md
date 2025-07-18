@@ -114,3 +114,72 @@ int reste = a % b;      // 3
 
 ---
 
+### 🔢 **Exercice – Calculette Java**
+
+#### 🎯 Objectif :
+
+S'entraîner à utiliser les opérateurs arithmétiques, le modulo, les raccourcis et l'incrémentation.
+
+---
+
+### 📝 Consignes :
+
+Écris un programme Java qui fait les étapes suivantes :
+
+---
+
+### 🧩 Partie 1 : Opérations de base
+
+1. Crée deux entiers `a = 17` et `b = 4`.
+2. Calcule et affiche :
+
+   * La **somme**
+   * La **différence**
+   * Le **produit**
+   * Le **quotient entier**
+   * Le **reste (modulo)**
+
+---
+
+### 🧩 Partie 2 : Utilisation des raccourcis
+
+1. Déclare une variable `x = 10`.
+2. Applique successivement :
+
+   * `x += 5;`
+   * `x *= 2;`
+   * `x %= 7;`
+3. Affiche `x` après chaque étape.
+
+---
+
+### 🧩 Partie 3 : Incrémentation et décrémentation
+
+1. Crée une variable `int n = 5;`
+2. Applique et affiche les résultats :
+
+   * `int a = n++;`
+   * `int b = ++n;`
+   * Affiche les valeurs de `a`, `b` et `n`.
+
+---
+
+### 🧪 Exemple de sortie attendue (abrégée) :
+
+```
+Somme : 21
+Différence : 13
+Produit : 68
+Quotient entier : 4
+Reste : 1
+
+x après += 5 : 15
+x après *= 2 : 30
+x après %= 7 : 2
+
+a = 5
+b = 7
+n = 7
+```
+
+---

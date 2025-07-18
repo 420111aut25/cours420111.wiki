@@ -160,14 +160,11 @@ char estFini = false;
 
 ---
 
-## 🧪 Exercices
 
 
+## 🎯 Exercice 1 
 
-# Exo_1
-Niveau : 1 ⭐
-
-**Exercice** :
+🔧 **Consigne** :
 
 Créer et afficher les variables avec le meilleur type possible
 
@@ -186,31 +183,42 @@ Créer et afficher les variables avec le meilleur type possible
 1. Une variable qui se rappelle si le prof était bon ou pas (true?)
 
 1. Note en lettre qu'un étudiant obtient au cours (A)
-    
+
+📝 **Exemple attendu à l'écran**  :
+
+```
+32
+7512
+8905430
+45000.25
+960540388
+true
+A
+```
 
 <details>
-<summary>Solutions</summary>
+<summary>Réponse</summary>
 
 1.  
     ```java
-    byte age = 18;
+    byte age = 12;
     ```
 1.  
     ```java
-    short populationMV = 7500;
+    short populationMV = 7512;
     ```
 
 1.  
     ```java
-    int populationQC = 9_000_000;
+    int populationQC = 8_905_430;
     ```
 1.  
     ```java
-    float revenu = 70000.60;
+    float revenu = 45000.25;
     ```
 1.  
     ```java
-    int nbGoutteEau = 960_000_000 //Un argument pourrait être fait pour utiliser un long en suggérant que la piscine pourrait possiblement être beaucoup plus grande et un long pourrait être plus sécuritaire.
+    int nbGoutteEau = 960_540_388 //Un argument pourrait être fait pour utiliser un long en suggérant que la piscine pourrait possiblement être beaucoup plus grande et un long pourrait être plus sécuritaire.
     ```
 1.  
     ```java
@@ -220,5 +228,142 @@ Créer et afficher les variables avec le meilleur type possible
     ```java
     char noteEleve = 'A';
     ```
+
+</details>
+
+
+---
+
+## 🎯 Exercice 2
+
+🔧 **Consigne** :
+
+Créer et afficher les variables avec le **meilleur type possible**
+
+1. Âge d'un chat domestique (environ 8 ans)
+
+2. Nombre d'étudiants dans une petite école secondaire (environ 420)
+
+3. Nombre d’habitants à Montréal (environ 1.7 million)
+
+4. Salaire annuel d’un développeur junior (\~52 000.75 \$)
+
+5. Nombre de grains de sable dans un seau (\~25 000 000)
+
+6. Une variable indiquant si une lumière est allumée (`false`)
+
+7. La lettre de la section d’un cours (par exemple `B`)
+
+📝 **Exemple attendu à l'écran** :
+
+```
+8
+420
+1700000
+52000.75
+25000000
+false
+B
+```
+
+<details>
+<summary>Réponse</summary>
+
+1. ```java
+   byte ageChat = 8;
+   ```
+
+2. ```java
+   short nbElevesEcole = 420;
+   ```
+
+3. ```java
+   int populationMontreal = 1_700_000;
+   ```
+
+4. ```java
+   float salaireAnnuel = 52000.75f;
+   ```
+
+5. ```java
+   int nbGrainsSable = 25_000_000;
+   ```
+
+6. ```java
+   boolean lumiereAllumee = false;
+   ```
+
+7. ```java
+   char sectionCours = 'B';
+   ```
+
+</details>
+
+
+
+
+
+
+
+
+
+---
+
+## 🎯 Exercice 3
+
+🔧 **Consigne** :
+
+Créer et afficher les variables avec le **meilleur type primitif possible**, dans l’ordre ci-dessous :
+
+1. Une lettre qui représente une réponse à un quiz (par exemple `C`)
+2. Est-ce que l’alarme est activée (`true`) ?
+3. Le nombre d'habitants dans un petit village (environ 1 200)
+4. Âge d'un enfant (environ 5 ans)
+5. Le revenu annuel d’un dentiste (\~98 500.95 \$)
+6. Le nombre d’étoiles visibles à l’œil nu (\~6 000)
+7. Estimation du nombre de cellules dans un corps humain (environ 37 000 000 000 000)
+
+📝 **Exemple attendu à l'écran** :
+
+```
+C
+true
+1200
+5
+98500.95
+6000
+37000000000000
+```
+
+<details>
+<summary>Réponse</summary>
+
+1. ```java
+   char reponseQuiz = 'C';
+   ```
+
+2. ```java
+   boolean alarmeActivee = true;
+   ```
+
+3. ```java
+   short populationVillage = 1200;
+   ```
+
+4. ```java
+   byte ageEnfant = 5;
+   ```
+
+5. ```java
+   float revenuDentiste = 98500.95f;
+   ```
+
+6. ```java
+   short nbEtoilesVisibles = 6000;
+   ```
+
+7. ```java
+   long nbCellulesHumain = 37_000_000_000_000L;
+   ```
 
 </details>

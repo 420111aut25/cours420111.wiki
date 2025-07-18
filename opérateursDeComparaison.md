@@ -122,6 +122,39 @@ if (score >= 60) {
     System.out.println("Réussi !");
 }
 ```
+---
+
+# 🧠 **Exercices – Les opérateurs de comparaison en Java**
 
 ---
+
+## 📘 Partie 1 : Théorie – Vrai ou Faux ?
+
+> **Consigne** : Indique si chaque expression retourne `true` ou `false` en Java.
+
+---
+
+1. `7 == 7` → ❓
+2. `5 != 10` → ❓
+3. `4 > 9` → ❓
+4. `12 <= 12` → ❓
+5. `3.0 == 3` → ❓
+6. `'A' < 'Z'` → ❓
+7. `'a' == 'A'` → ❓
+
+
+---
+
+## 🧠 Partie 2 : Lecture de code
+
+> **Consigne** : Que va afficher ce programme ?
+
+```java
+char c1 = 'B';
+char c2 = 'b';
+
+System.out.println(c1 < c2);
+```
+---
+
 

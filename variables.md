@@ -77,6 +77,45 @@ Java exige que chaque variable soit initialisée **avant** son utilisation. Sino
 
 ---
 
+## 🎯 Exercice 1 
+
+🔧 **Consigne** :
+
+1. Déclare trois variables **entières** :
+
+   * `age`
+   * `taille`
+   * `anneeNaissance`
+
+2. Initialise-les avec  `16`, `170` et `2008` respectivement.
+
+3. Affiche chaque variable avec `System.out.println`.
+
+📝 **Exemple attendu à l'écran**  :
+
+```
+16
+170
+2008
+```
+
+<details>
+    <summary>Réponse</summary>
+    
+```java
+int age = 16;
+int taille = 170;
+int anneeNaissance = 2008;
+
+System.out.println(age);
+System.out.println(taille);
+System.out.println(anneeNaissance);
+```
+</details>
+
+
+---
+
 
 
 

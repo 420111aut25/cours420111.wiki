@@ -148,3 +148,83 @@ false
 </details>
 
 ---
+
+## 🟢 **Exercice 1 – Vrai ou faux ? (Quiz rapide)**
+
+```java
+boolean a = true;
+boolean b = false;
+
+System.out.println(a && b);     // ?
+System.out.println(!b);         // ?
+System.out.println(a || b);     // ?
+System.out.println(!(a && b));  // ?
+```
+
+> ✏️ **Question :** Indique ce qui s’affiche à chaque ligne.
+
+---
+
+## 🟡 **Exercice 2 – Peut-il conduire ?**
+
+Écris une comparaison qui vérifie si une personne peut conduire en fonction de son age et si elle a le permis.
+
+Critères pour pouvoir conduire:
+
+* Elle a 18 ans ou plus **et** elle possède un permis.
+
+```java
+int age = 20;
+boolean aLePermis = true;
+
+// Complète ici
+```
+
+> 💡 Astuce : Utilise `&&` pour combiner les deux conditions.
+
+---
+
+## 🟡 **Exercice 3 – Accès restreint**
+
+On veut donner accès à un site **seulement** si l’utilisateur est :
+
+* Membre **ou** admin,
+* Et **pas banni**.
+
+Complète :
+
+```java
+boolean estMembre = true;
+boolean estAdmin = false;
+boolean estBanni = false;
+
+
+```
+
+> 💡 Tu devras utiliser `||` et `!`.
+
+---
+
+## 🟠 **Exercice 4 – Pluie et parapluie**
+
+Écris un programme qui affiche true si tu es mouillé:
+
+```java
+boolean pluie = true;
+boolean parapluie = false;
+
+// Complète ici
+```
+
+---
+
+## 🔴 **Exercice 5 – Validation d’une note**
+
+Affiche "true" **seulement si** la note est **entre 0 et 100 inclus**. Sinon, affiche "false".
+
+```java
+int note = 105;
+
+// Complète ici
+```
+---

@@ -201,3 +201,64 @@ System.out.println(c); // Hello World
   - Appelées sur une instance de la classe `String`.
   - Exemples : `length()`, `charAt()`, `substring()`, `toLowerCase()`.
 
+---
+
+### 💡 **Exercice – Statique ou non ? Manipule les chaînes !**
+
+#### 🎯 Objectif :
+
+Utiliser correctement les **méthodes statiques et non-statiques** de la classe `String`.
+
+---
+
+#### 📝 Consignes :
+
+Écris un programme Java qui réalise les étapes suivantes :
+
+---
+
+### 🧩 Partie 1 : Méthodes **statiques**
+
+1. Crée un tableau de `String` contenant les mots suivants : `"Java"`, `"est"`, `"puissant"`.
+2. Utilise `String.join()` pour créer une phrase complète à partir de ces mots, séparés par un espace.
+3. Utilise `String.format()` pour afficher :
+   `"Phrase formatée : [la phrase] (longueur : [X] caractères)"`
+   *(où X est la longueur de la phrase)*
+
+---
+
+### 🧩 Partie 2 : Méthodes **non-statiques**
+
+1. À partir de la phrase obtenue ci-dessus :
+
+   * Affiche-la en **majuscules**.
+   * Affiche-la en **minuscules**.
+   * Récupère le caractère à l’indice 5 et affiche-le.
+   * Extrait une **sous-chaîne** allant de l’indice 5 à 11 (non inclus).
+   * Vérifie si la chaîne contient le mot `"puissant"`.
+
+---
+
+#### 🧪 Exemple de sortie attendue (en abrégé) :
+
+```
+Phrase formatée : Java est puissant (longueur : 17 caractères)
+MAJUSCULES : JAVA EST PUISSANT
+minuscules : java est puissant
+Caractère à l’indice 5 : e
+Sous-chaîne (5 à 11) : est pu
+Contient "puissant" ? true
+```
+
+---
+
+#### ✅ Bonus :
+
+Utilise `String.valueOf()` pour convertir un `double` (ex : `3.14`) en `String` et affiche :
+
+```
+La valeur PI convertie en chaîne est : 3.14
+```
+
+---
+

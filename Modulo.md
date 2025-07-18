@@ -215,3 +215,15 @@ System.out.println(13 % 10); // 3
 ```
 
 ---
+
+# Exercices
+
+1. Quelle est la solution à ce calcul : `45 % 12`?
+
+1. Quelle est la solution à ce calcul : `234 % 33`?
+
+1. Quelle est la solution à ce calcul : `2345765432 % 3242`?
+
+1. Mentalement, faites le calcul suivant : `1234123536432435646734235523532 % 2` 
+
+1. Réaliser un programme qui écrit tous les chiffres non divisible par 6 entre 1 et 100
