@@ -100,3 +100,75 @@ System.out.println(valeurs[2]);   // 40
 * Ne jamais dépasser les **bornes** du tableau !
 
 ---
+
+Très bien ! Voici une nouvelle version des **3 exercices** sur les **tableaux 1D en Java**, cette fois avec **différents types de données** (`int`, `double`, `String`, `boolean`) comme dans la matière vue.
+
+---
+
+### 🔹 **Exercice 1 : Tableaux de `double`**
+
+Crée un tableau `temperatures` qui contient 4 températures mesurées : 22.5, 19.8, 21.0, 23.3
+Puis affiche la première et la dernière température.
+
+```java
+public class Exo1 {
+    public static void main(String[] args) {
+        // Création avec initialisation directe
+        
+
+        // Affichage
+ 
+    }
+}
+```
+### Sortie attendue
+
+```
+Première : 22.5
+Dernière : 23.3
+```
+---
+
+### 🔹 **Exercice 2 : Tableaux de `String`**
+
+Déclare un tableau `jours` de 7 chaînes (`String`) pour stocker les jours de la semaine.
+Affecte les valeurs manuellement, puis affiche l'avant dernier jour : (`samedi`).
+
+```java
+public class Exo2 {
+    public static void main(String[] args) {
+        // Déclaration et initialisation
+
+        // Affectation manuelle
+ 
+
+        // Affichage du jour du week-end
+       
+    }
+}
+```
+### Sortie attendue
+
+```
+Avant dernier jours : samedi
+```
+
+---
+
+### 🔹 **Exercice 3 : Tableau de `boolean` et `.length`**
+
+Un tableau `reponses` contient les réponses à un QCM (true si bonne réponse, false sinon).
+
+1. Initialise un tableau de 3 réponses : `true, false, true`
+2. Affiche le nombre total de réponses et la 2e réponse.
+
+```java
+public class Exo3 {
+    public static void main(String[] args) {
+        boolean[] reponses = _______________________________________;
+
+        System.out.println("Nombre de réponses : " + ___________________);
+        System.out.println("Deuxième réponse : " + ______________________);
+    }
+}
+```

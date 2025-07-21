@@ -108,3 +108,139 @@ while (!telechargeFini) {
 * Toujours s’assurer qu’un **élément fait évoluer la condition**, sinon boucle infinie !
 
 ---
+
+
+### 🔹 **Exercice 1 : Compter jusqu’à 5**
+
+Utilise une boucle `while` pour afficher les nombres de **1 à 5**.
+
+```java
+public class Exo1 {
+    public static void main(String[] args) {
+        // Initialisation de la variable
+        
+        // Boucle while de 1 à 5
+       
+    }
+}
+```
+
+### Sortie attendue
+
+```
+1  
+2  
+3  
+4  
+5
+```
+
+---
+
+### 🔹 **Exercice 2 : Compte à rebours**
+
+Utilise une boucle `while` pour afficher un **compte à rebours de 5 à 1**, puis affiche `"Go !"`
+
+```java
+public class Exo2 {
+    public static void main(String[] args) {
+        // Initialisation de la variable
+        
+
+        // Boucle de décompte
+       
+    }
+}
+```
+
+### Sortie attendue
+
+```
+5  
+4  
+3  
+2  
+1  
+Go !
+```
+
+---
+
+
+### 🔹 **Exercice 3 : Somme cumulée jusqu’à un seuil**
+
+Utilise une boucle `while` pour additionner des nombres jusqu’à ce que la **somme dépasse 20**.
+À chaque tour, **ajoute 5** et affiche la somme actuelle.
+
+```java
+public class Exo3 {
+    public static void main(String[] args) {
+        // Initialisation de la somme
+        
+
+        // Boucle tant que la somme est ≤ 20
+       
+    }
+}
+```
+
+### Sortie attendue
+
+```
+Somme : 5  
+Somme : 10  
+Somme : 15  
+Somme : 20  
+Somme : 25
+```
+
+---
+
+### 🔹 **Exercice 4 : Afficher un tableau**
+
+
+Utilise une boucle `while` pour afficher le tableau suivant : {43,256,3,796,35,67}
+
+```java
+public class Exo3 {
+    public static void main(String[] args) {
+        // Compte à rebours
+       
+    }
+}
+```
+
+### Sortie attendue
+
+```
+43
+256
+3
+796
+35
+67
+```
+
+---
+
+### 🔹 **Exercice 5 : Afficher un tableau sexy**
+
+
+Utilise une boucle `while` pour afficher le tableau suivant : {43,256,3,796,35,67}
+
+```java
+public class Exo3 {
+    public static void main(String[] args) {
+        // Compte à rebours
+       
+    }
+}
+```
+
+### Sortie attendue
+
+```
+[43,256,3,796,35,67]
+```
+
+---

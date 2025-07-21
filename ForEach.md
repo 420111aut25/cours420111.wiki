@@ -103,3 +103,138 @@ for (int note : notes) {
 * À éviter si tu as besoin de **l’indice** ou de **modifier** les éléments.
 
 ---
+
+
+### 🔹 **Exercice 1 : Afficher les éléments d’un tableau**
+
+Déclare un tableau `fruits` contenant les éléments suivants :
+`"Pomme"`, `"Banane"`, `"Cerise"`, `"Date"`.
+
+Utilise une boucle `for-each` pour afficher chaque fruit.
+
+```java
+public class Exo1 {
+    public static void main(String[] args) {
+        // Déclaration et initialisation du tableau
+        
+        // Parcours avec for-each et affichage
+        
+    }
+}
+```
+
+### Sortie attendue
+
+```
+Pomme  
+Banane  
+Cerise  
+Date
+```
+
+---
+
+### 🔹 **Exercice 2 : Somme des valeurs d’un tableau**
+
+Déclare un tableau `nombres` avec les valeurs :
+`5, 8, 12, 20`.
+
+Calcule la somme des éléments en utilisant une boucle `for-each` puis affiche le résultat.
+
+```java
+public class Exo2 {
+    public static void main(String[] args) {
+        // Initialisation du tableau
+        
+        // Calcul de la somme avec for-each
+        
+        // Affichage de la somme
+        
+    }
+}
+```
+
+### Sortie attendue
+
+```
+Somme : 45
+```
+
+---
+
+### 🔹 **Exercice 3 : Compter les mots**
+
+Déclare un tableau `mots` contenant :
+`"chat"`, `"chien"`, `"oiseau"`, `"poisson"`, `"chat"`.
+
+Utilise une boucle `for-each` pour compter le nombre de fois que le mot `"chat"` apparaît, puis affiche ce nombre.
+
+```java
+public class Exo3 {
+    public static void main(String[] args) {
+        // Initialisation du tableau
+        
+        // Compteur et boucle for-each pour compter "chat"
+        
+        // Affichage du résultat
+        
+    }
+}
+```
+
+### Sortie attendue
+
+```
+Le mot "chat" apparaît 2 fois.
+```
+
+---
+
+### 🔹 **Exercice 4 : Afficher un tableau**
+
+
+Utilise une boucle `for-each` pour afficher le tableau suivant : {43,256,3,796,35,67}
+
+```java
+public class Exo3 {
+    public static void main(String[] args) {
+        // Compte à rebours
+       
+    }
+}
+```
+
+### Sortie attendue
+
+```
+43
+256
+3
+796
+35
+67
+```
+
+---
+
+### 🔹 **Exercice 5 : Afficher un tableau sexy**
+
+
+Utilise une boucle `for-each` pour afficher le tableau suivant : {43,256,3,796,35,67}
+
+```java
+public class Exo3 {
+    public static void main(String[] args) {
+        // Compte à rebours
+       
+    }
+}
+```
+
+### Sortie attendue
+
+```
+[43,256,3,796,35,67]
+```
+
+---

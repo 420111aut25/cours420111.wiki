@@ -97,3 +97,89 @@ do {
 * Idéale pour les **saisies utilisateur**, les **menus interactifs**, etc.
 
 ---
+
+### 🔹 **Exercice 1 : Afficher les nombres de 1 à 5**
+
+Utilise une boucle `do-while` pour afficher les nombres de **1 à 5**.
+
+```java
+public class Exo1 {
+    public static void main(String[] args) {
+        // Initialisation de la variable
+        
+        // Boucle do-while de 1 à 5
+        
+    }
+}
+```
+
+### Sortie attendue
+
+```
+1  
+2  
+3  
+4  
+5
+```
+
+---
+
+### 🔹 **Exercice 2 : Compte à rebours**
+
+Utilise une boucle `do-while` pour afficher un **compte à rebours de 5 à 1**, puis affiche `"Go !"`.
+
+```java
+public class Exo2 {
+    public static void main(String[] args) {
+        // Initialisation de la variable
+        
+
+        // Boucle do-while de décompte
+       
+        // Affichage final "Go !"
+    }
+}
+```
+
+### Sortie attendue
+
+```
+5  
+4  
+3  
+2  
+1  
+Go !
+```
+
+---
+
+### 🔹 **Exercice 3 : Somme croissante**
+
+Utilise une boucle `do-while` pour additionner des valeurs de 2 en 2, en partant de 0,
+et affiche la somme à chaque étape, tant que la somme est **inférieure ou égale à 10**.
+
+```java
+public class Exo3 {
+    public static void main(String[] args) {
+        // Initialisation de la somme
+        
+
+        // Boucle do-while d’addition
+       
+    }
+}
+```
+
+### Sortie attendue
+
+```
+Somme : 2  
+Somme : 4  
+Somme : 6  
+Somme : 8  
+Somme : 10
+```
+
+---

@@ -134,3 +134,86 @@ for (int i = 1; i <= 10; i++) {
 Ces instructions rendent tes boucles **plus souples et plus efficaces**, à condition d’être bien utilisées.
 
 ---
+
+### 🔹 **Exercice 1 : Arrêt à une valeur précise**
+
+Parcours les nombres de 1 à 10 avec une boucle `for`.
+Dès que tu atteins le nombre 6, **arrête la boucle avec `break`**.
+
+```java
+public class Exo1 {
+    public static void main(String[] args) {
+        // Boucle for de 1 à 10
+        // Interrompre si i == 6
+    }
+}
+```
+
+### Sortie attendue
+
+```
+1  
+2  
+3  
+4  
+5
+```
+
+---
+
+### 🔹 **Exercice 2 : Ignorer les multiples de 3**
+
+Utilise une boucle `for` de 1 à 10.
+Affiche tous les nombres **sauf ceux divisibles par 3**, en utilisant `continue`.
+
+```java
+public class Exo2 {
+    public static void main(String[] args) {
+        // Boucle for de 1 à 10
+        // Utiliser continue pour ignorer les multiples de 3
+    }
+}
+```
+
+### Sortie attendue
+
+```
+1  
+2  
+4  
+5  
+7  
+8  
+10
+```
+
+---
+
+### 🔹 **Exercice 3 : Parcours d’un tableau et arrêt à un mot**
+
+Déclare un tableau `animaux` contenant :
+`"chat", "chien", "souris", "lion", "tigre"`.
+
+Utilise une boucle `for-each` pour parcourir ce tableau,
+et **arrête la boucle dès que tu rencontres `"lion"`**.
+
+```java
+public class Exo3 {
+    public static void main(String[] args) {
+        // Déclaration du tableau
+        
+        // Boucle for-each avec break quand "lion"
+    }
+}
+```
+
+### Sortie attendue
+
+```
+chat  
+chien  
+souris
+```
+
+---
+

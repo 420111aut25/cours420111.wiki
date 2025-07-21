@@ -106,3 +106,129 @@ for (int i = 0; i <= 10; i += 2) {
 * Elle est souvent utilisée avec des **compteurs**, des **indices de tableaux**, ou pour **générer des suites**.
 
 ---
+
+### 🔹 **Exercice 1 : Afficher les entiers de 1 à 5**
+
+Utilise une boucle `for` pour afficher les nombres **de 1 à 5**, chacun sur une nouvelle ligne.
+
+```java
+public class Exo1 {
+    public static void main(String[] args) {
+        // Boucle de 1 à 5
+       
+    }
+}
+```
+
+### Sortie attendue
+
+```
+1  
+2  
+3  
+4  
+5
+```
+
+---
+
+### 🔹 **Exercice 2 : Nombres pairs entre 0 et 10**
+
+Utilise une boucle `for` pour afficher uniquement les **nombres pairs** de **0 à 10**.
+
+```java
+public class Exo2 {
+    public static void main(String[] args) {
+        // Boucle pour les nombres pairs
+       
+    }
+}
+```
+
+### Sortie attendue
+
+```
+0  
+2  
+4  
+6  
+8  
+10
+```
+
+---
+
+### 🔹 **Exercice 3 : Compte à rebours**
+
+Utilise une boucle `for` pour faire un **compte à rebours** de **5 à 1**, puis affiche `"Go !"` à la fin.
+
+```java
+public class Exo3 {
+    public static void main(String[] args) {
+        // Compte à rebours
+       
+    }
+}
+```
+
+### Sortie attendue
+
+```
+5  
+4  
+3  
+2  
+1  
+Go !
+```
+
+---
+
+### 🔹 **Exercice 4 : Afficher un tableau**
+
+
+Utilise une boucle `for` pour afficher le tableau suivant : {43,256,3,796,35,67}
+
+```java
+public class Exo3 {
+    public static void main(String[] args) {
+        // Compte à rebours
+       
+    }
+}
+```
+
+### Sortie attendue
+
+```
+43
+256
+3
+796
+35
+67
+```
+
+---
+
+### 🔹 **Exercice 5 : Afficher un tableau sexy**
+
+
+Utilise une boucle `for` pour afficher le tableau suivant : {43,256,3,796,35,67}
+
+```java
+public class Exo3 {
+    public static void main(String[] args) {
+        // Compte à rebours
+       
+    }
+}
+```
+
+### Sortie attendue
+
+```
+[43,256,3,796,35,67]
+```
+
+---

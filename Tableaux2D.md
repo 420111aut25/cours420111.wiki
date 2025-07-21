@@ -94,3 +94,111 @@ System.out.println(grille[0].length); // 3 colonnes
 * Attention aux **indices hors limites** et aux **lignes irrégulières**.
 
 ---
+
+---
+
+### 🔹 **Exercice 1 : Matrice de `int`**
+
+Crée un tableau 2D `matrice` de 2 lignes et 3 colonnes, et affecte les valeurs suivantes :
+
+```
+1  2  3  
+4  5  6
+```
+
+Puis affiche l'élément qui contient un 5.
+
+```java
+public class Exo1 {
+    public static void main(String[] args) {
+        // Déclaration et création
+        
+        // Affectation manuelle
+        
+
+        // Affichage d’un élément
+       
+    }
+}
+```
+
+### Sortie attendue
+
+```
+Élément : 5
+```
+
+---
+
+### 🔹 **Exercice 2 : Grille de `String`**
+
+Initialise directement un tableau 2D `mots` avec les valeurs suivantes :
+
+```
+"Bonjour"  "le"  
+"monde"    "!"
+```
+
+Puis affiche le mot **"monde"** à l’aide de ses indices.
+
+```java
+public class Exo2 {
+    public static void main(String[] args) {
+        // Initialisation rapide
+        
+
+        // Affichage du mot "monde"
+        
+    }
+}
+```
+
+### Sortie attendue
+
+```
+Mot : monde
+```
+
+---
+
+### 🔹 **Exercice 3 : Tableau 2D de `boolean` et `.length`**
+
+Un tableau `cases` indique si certaines cases d’un jeu sont accessibles (`true`) ou bloquées (`false`).
+Initialise le tableau suivant :
+
+```java
+{
+  {true, false, true},
+  {true, true, false}
+}
+```
+
+Puis affiche :
+
+* Le **nombre de lignes**
+* Le **nombre de colonnes** de la première ligne
+* L’état de la dernière case de la premier ligne
+
+```java
+public class Exo3 {
+    public static void main(String[] args) {
+        // Initialisation du tableau
+        
+
+        // Affichage des informations
+       
+    }
+}
+```
+
+### Sortie attendue
+
+```
+Lignes : 2  
+Colonnes : 3  
+Dernière case de la première ligne accessible ? true
+```
+
+---
+
+

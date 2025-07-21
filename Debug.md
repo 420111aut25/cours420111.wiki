@@ -109,3 +109,80 @@ Pour des projets plus complexes, tu peux créer un fichier `.vscode/launch.json`
 * C’est un outil **puissant pour apprendre, tester et corriger ton code**
 
 ---
+
+### 🔹 **Exercice 1 : Observer les variables**
+
+Crée un programme avec 3 variables entières. Calcule leur somme dans une 4e variable.
+Ajoute un **point d’arrêt** sur la ligne du calcul pour observer les valeurs.
+
+```java
+public class Exo1 {
+    public static void main(String[] args) {
+        int a = 4;
+        int b = 7;
+        int c = 3;
+
+        int somme = a + b + c; // ← Place ton point d’arrêt ici
+
+        System.out.println("Somme : " + somme);
+    }
+}
+```
+
+### 🎯 Objectif
+
+* Lancer le **débogueur** (`F5`)
+* Vérifier les valeurs de `a`, `b`, `c` et `somme` dans l’onglet **Variables**
+
+---
+
+### 🔹 **Exercice 2 : Suivre une boucle pas à pas**
+
+Utilise une **boucle `for`** pour additionner des nombres.
+Observe à chaque tour comment la variable `total` évolue.
+
+```java
+public class Exo2 {
+    public static void main(String[] args) {
+        int total = 0;
+
+        for (int i = 1; i <= 5; i++) {
+            total += i; // ← Mets un point d’arrêt ici
+        }
+
+        System.out.println("Résultat final : " + total);
+    }
+}
+```
+
+### 🎯 Objectif
+
+* Utiliser **Step Over** (⏭️) pour avancer ligne par ligne
+* Observer **l’évolution de `total`** dans le **debug panel**
+
+---
+
+### 🔹 **Exercice 3 : Comprendre une erreur**
+
+Ce programme va planter à l’exécution. Utilise le débogueur pour comprendre pourquoi.
+
+```java
+public class Exo3 {
+    public static void main(String[] args) {
+        int[] nombres = {1, 2, 3};
+
+        for (int i = 0; i <= 3; i++) {
+            System.out.println(nombres[i]); // ← Mets un point d’arrêt ici
+        }
+    }
+}
+```
+
+### 🎯 Objectif
+
+* Repérer **la cause de l’erreur**
+* Utiliser le débogueur pour voir **la valeur de `i`** au moment du crash
+* Corriger l’erreur (indice : attention à l’indice `3`)
+
+---
+

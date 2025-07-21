@@ -114,3 +114,85 @@ if (score >= 90) {
 
 ---
 
+### 🔹 **Exercice 1 : Majeur ou mineur**
+
+Crée une variable `age`, puis affiche `"Majeur"` si la personne a **18 ans ou plus**, sinon affiche `"Mineur"`.
+
+```java
+public class Exo1 {
+    public static void main(String[] args) {
+        // Déclaration de l’âge
+        
+
+        // Vérification de la majorité
+       
+    }
+}
+```
+
+### Sortie attendue (si `age = 17`)
+
+```
+Mineur
+```
+
+---
+
+### 🔹 **Exercice 2 : Résultat d’un examen**
+
+Crée une variable `note`, puis affiche :
+
+* `"Excellent"` si la note ≥ 90
+* `"Très bien"` si la note ≥ 75
+* `"Passable"` si la note ≥ 60
+* `"Échec"` sinon
+
+```java
+public class Exo2 {
+    public static void main(String[] args) {
+        // Déclaration de la note
+        
+
+        // Conditions selon la note
+       
+    }
+}
+```
+
+### Sortie attendue (si `note = 78`)
+
+```
+Très bien
+```
+
+---
+
+### 🔹 **Exercice 3 : Type de personnage**
+
+Crée une variable `niveau`, puis affiche :
+
+* `"Débutant"` si le niveau < 10
+* `"Intermédiaire"` si le niveau est entre 10 et 19
+* `"Avancé"` si le niveau est entre 20 et 29
+* `"Maître"` à partir de 30
+
+```java
+public class Exo3 {
+    public static void main(String[] args) {
+        // Déclaration du niveau
+        
+
+        // Classification du personnage
+       
+    }
+}
+```
+
+### Sortie attendue (si `niveau = 25`)
+
+```
+Avancé
+```
+
+---
+

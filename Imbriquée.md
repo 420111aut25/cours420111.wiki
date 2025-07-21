@@ -104,3 +104,138 @@ for (int i = 0; i < matrice.length; i++) {
 * Très utile pour les **grilles**, **matrices**, et **structures répétitives**.
 
 ---
+
+
+### 🔹 **Exercice 1 : Grille de `*` avec deux `for`**
+
+Utilise **deux boucles `for` imbriquées** pour afficher une grille de 4 lignes et 6 colonnes remplie de `*`.
+
+```java
+public class Exo1 {
+    public static void main(String[] args) {
+        // Boucle extérieure : lignes
+        for (int i = 0; i < 4; i++) {
+            // Boucle intérieure : colonnes
+            for (int j = 0; j < 6; j++) {
+                System.out.print("* ");
+            }
+            System.out.println(); // Retour à la ligne
+        }
+    }
+}
+```
+
+### Sortie attendue
+
+```
+* * * * * *  
+* * * * * *  
+* * * * * *  
+* * * * * *  
+```
+
+---
+
+### 🔹 **Exercice 2 : Afficher une matrice de nombres**
+
+Crée une **matrice 2D d'entiers** et affiche son contenu ligne par ligne avec deux boucles imbriquées.
+
+```java
+public class Exo2 {
+    public static void main(String[] args) {
+        int[][] matrice = {
+            {10, 20},
+            {30, 40},
+            {50, 60}
+        };
+
+        // Parcours de la matrice
+        for (int i = 0; i < matrice.length; i++) {
+            for (int j = 0; j < matrice[i].length; j++) {
+                System.out.print(matrice[i][j] + " ");
+            }
+            System.out.println();
+        }
+    }
+}
+```
+
+### Sortie attendue
+
+```
+10 20  
+30 40  
+50 60
+```
+
+---
+
+### 🔹 **Exercice 3 : Triangle d’étoiles croissant**
+
+Utilise des boucles imbriquées pour afficher un **triangle d’étoiles**. La première ligne contient 1 étoile, la deuxième 2, etc.
+
+```java
+public class Exo3 {
+    public static void main(String[] args) {
+        for (int i = 1; i <= 5; i++) {
+            for (int j = 0; j < i; j++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+    }
+}
+```
+
+### Sortie attendue
+
+```
+*  
+**  
+***  
+****  
+*****
+```
+
+---
+
+### 🧩 **Défi visuel : Dessiner un damier `#` et `.`**
+
+Affiche un **damier de 6 lignes par 6 colonnes**, avec des `#` et `.` en alternance (comme un échiquier).
+
+```java
+public class DefiDamier {
+    public static void main(String[] args) {
+        for (int ligne = 0; ligne < 6; ligne++) {
+            for (int col = 0; col < 6; col++) {
+                if ((ligne + col) % 2 == 0) {
+                    System.out.print("# ");
+                } else {
+                    System.out.print(". ");
+                }
+            }
+            System.out.println(); // Retour à la ligne
+        }
+    }
+}
+```
+
+### Sortie attendue
+
+```
+# . # . # .  
+. # . # . #  
+# . # . # .  
+. # . # . #  
+# . # . # .  
+. # . # . #  
+```
+
+---
+
+## 🎯 Objectif
+
+* Utiliser **deux boucles imbriquées**
+* Alterner les symboles selon la **position dans la grille**
+* S'appuyer sur l'expression `(ligne + col) % 2` pour alterner
+

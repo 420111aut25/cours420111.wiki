@@ -83,3 +83,92 @@ String grade = (score >= 90) ? "A" : (score >= 75) ? "B" : "C";
 
 ---
 
+
+### 🔹 **Exercice 1 : Adulte ou non**
+
+Crée une variable `int age` et utilise l’opérateur ternaire pour initialiser une variable `String statut` :
+
+* `"Majeur"` si l’âge est supérieur ou égal à 18
+* `"Mineur"` sinon
+
+Puis affiche la variable `statut`.
+
+```java
+public class Exo1 {
+    public static void main(String[] args) {
+        // Déclaration de l’âge
+        
+
+        // Utilisation du ternaire pour déterminer le statut
+        
+
+        // Affichage
+       
+    }
+}
+```
+
+### Sortie attendue (si `age = 15`)
+
+```
+Mineur
+```
+
+---
+
+### 🔹 **Exercice 2 : Résultat de l’élève**
+
+Crée une variable `int note`, et utilise un opérateur ternaire pour afficher :
+
+* `"Réussi"` si la note est supérieure ou égale à 60
+* `"Échoué"` sinon
+
+**Astuce** : Tu peux afficher directement dans le `System.out.println()`.
+
+```java
+public class Exo2 {
+    public static void main(String[] args) {
+        // Déclaration de la note
+        
+
+        // Affichage immédiat avec ternaire
+       
+    }
+}
+```
+
+### Sortie attendue (si `note = 72`)
+
+```
+Réussi
+```
+
+---
+
+### 🔹 **Exercice 3 : Nombre pair ou impair**
+
+Crée une variable `int nombre`, puis utilise un ternaire pour afficher :
+
+* `"Pair"` si le nombre est divisible par 2
+* `"Impair"` sinon
+
+```java
+public class Exo3 {
+    public static void main(String[] args) {
+        // Déclaration du nombre
+        
+
+        // Affichage avec ternaire
+       
+    }
+}
+```
+
+### Sortie attendue (si `nombre = 7`)
+
+```
+Impair
+```
+
+---
+
