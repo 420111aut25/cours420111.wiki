@@ -95,3 +95,54 @@ sc.close();
 * ⚠️ Fais attention aux **sauts de ligne** après `nextInt()`
 * N’oublie pas de **fermer** ton scanner avec `close()`
 
+
+---
+
+### 🎯 Exercice 1 : Mot secret
+
+**Objectif :** Vérifie si l’utilisateur a saisi le bon mot secret.
+
+🧾 **Consignes :**
+
+* Demande un mot à l’utilisateur avec `next()`
+* Si le mot est `"java"`, affiche `"Accès autorisé"`
+* Sinon, affiche `"Mot incorrect"`
+
+🔧 Méthode : `next()`
+
+---
+
+### 🧮 **Exercice 2 (corrigé) : Multiplication surprise**
+
+**Objectif :** Lire un entier, le multiplier par un nombre fixe, et afficher le résultat.
+
+🧾 **Consignes :**
+
+* Demande à l’utilisateur un nombre entier avec `nextInt()`
+* Multiplie ce nombre par **7**
+* Affiche le résultat dans une phrase
+
+🖥️ **Exemple :**
+
+```
+Tape un nombre : 4  
+Résultat : 28
+```
+
+🔧 Méthode : `nextInt()`
+
+---
+
+### ✅ Exercice 3 : Confirmation de participation
+
+**Objectif :** Lire un booléen (`true` / `false`) et réagir.
+
+🧾 **Consignes :**
+
+* Demande : “Participes-tu à l’événement ? (true/false)”
+* Si `true`, affiche : “À bientôt !”
+* Si `false`, affiche : “Dommage, une prochaine fois.”
+
+🔧 Méthode : `nextBoolean()`
+
+---

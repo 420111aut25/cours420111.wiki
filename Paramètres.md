@@ -123,3 +123,105 @@ System.out.println(texte); // Affiche "Bonjour"
 * Pour les objets : **la référence est copiée** → on peut modifier le **contenu**, mais pas la **référence**.
 
 ---
+
+## ✅ **Exemple 1 : Type primitif (`int`) – aucun changement**
+
+```java
+public class Exemple1 {
+    public static void ajouterUn(int n) {
+        n = n + 1;
+        System.out.println("Dans la méthode : " + n); // Affiche 6
+    }
+
+    public static void main(String[] args) {
+        int x = 5;
+        ajouterUn(x);
+        System.out.println("Après la méthode : " + x); // Affiche 5
+    }
+}
+```
+
+🧠 **Analyse** : `n` est une **copie** de `x`. Modifier `n` ne change **pas** `x`.
+
+---
+
+## ✅ **Exemple 2 : Tableau (`int[]`) – contenu modifiable**
+
+```java
+public class Exemple2 {
+    public static void mettreZero(int[] tab) {
+        tab[1] = 0;
+    }
+
+    public static void main(String[] args) {
+        int[] valeurs = {10, 20, 30};
+        mettreZero(valeurs);
+        System.out.println(valeurs[1]); // Affiche 0
+    }
+}
+```
+
+🧠 **Analyse** : la **référence** au tableau est copiée, donc on peut **modifier le contenu** du tableau d’origine.
+
+---
+
+## ✅ **Exemple 3 : Tableau – tentative de remplacement (échoue)**
+
+```java
+public class Exemple3 {
+    public static void changerTableau(int[] tab) {
+        tab = new int[]{99, 99, 99};
+    }
+
+    public static void main(String[] args) {
+        int[] donnees = {1, 2, 3};
+        changerTableau(donnees);
+        System.out.println(donnees[0]); // Affiche 1
+    }
+}
+```
+
+🧠 **Analyse** : ici, on change **la référence locale `tab`**, mais cela **n’affecte pas** la variable `donnees` dans `main`.
+
+---
+
+## ✅ **Exemple 4 : `String` – pas modifié car immuable**
+
+```java
+public class Exemple4 {
+    public static void ajouterSuffixe(String texte) {
+        texte = texte + " ajouté";
+    }
+
+    public static void main(String[] args) {
+        String message = "Bonjour";
+        ajouterSuffixe(message);
+        System.out.println(message); // Affiche "Bonjour"
+    }
+}
+```
+
+🧠 **Analyse** : `String` est un objet **immuable**. La méthode modifie une **copie de la référence**, mais pas le contenu.
+
+---
+
+## ✅ **Exemple 5 : `String[]` – modifiable car tableau**
+
+```java
+public class Exemple5 {
+    public static void modifier(String[] mots) {
+        mots[0] = "Salut";
+    }
+
+    public static void main(String[] args) {
+        String[] phrases = {"Bonjour", "tout le monde"};
+        modifier(phrases);
+        System.out.println(phrases[0]); // Affiche "Salut"
+    }
+}
+```
+
+🧠 **Analyse** : Comme avec les tableaux `int[]`, le **contenu** du tableau `String[]` peut être modifié, car on passe une **copie de la référence**.
+
+---
+

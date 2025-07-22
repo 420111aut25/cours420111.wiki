@@ -214,4 +214,119 @@ public class Score {
 
 🧠 **À retenir** : Quand une variable locale a le **même nom** qu'une variable de classe, elle **la masque** dans le bloc où elle est déclarée. Pour accéder à la variable de classe malgré tout, on doit utiliser le nom de la classe (`Score.points` ici).
 
+---
+
+## 🧪 **Exercice 1 : Utilitaire `static` pour afficher un tableau**
+
+Crée une méthode `static` qui prend un tableau d’entiers en paramètre et l’affiche ligne par ligne.
+
+```java
+public class Exo1 {
+   
+    public static void main(String[] args) {
+        int[] valeurs = {43, 256, 3, 796, 35, 67};
+        afficherTableau(valeurs);
+    }
+}
+```
+
+### ✅ Objectif
+
+* Comprendre comment appeler une méthode `static` sans créer d’objet.
+* Utiliser une boucle `for`.
+
+### 🎯 Sortie attendue
+
+```
+43
+256
+3
+796
+35
+67
+```
+
+---
+
+
+## 🧪 Exercice 1 (nouveau) : Variable `static` et calcul de moyenne
+
+Crée une classe avec :
+
+* Une variable de classe `static int total` initialisée à 0,
+* Une variable de classe `static int compte` initialisée à 0,
+* Une méthode `static` `ajouterNote(int note)` qui ajoute la note à `total`, incrémente `compte`,
+* Une méthode `static` `afficherMoyenne()` qui calcule la moyenne (total / compte) et l’affiche avec deux décimales.
+
+```java
+public class Exercice1 {
+
+    // Déclare total et compte ici
+
+    public static void ajouterNote(int note) {
+        // Ajoute note à total, incrémente compte
+    }
+
+    public static void afficherMoyenne() {
+        // Calcule et affiche la moyenne avec deux décimales
+    }
+
+    public static void main(String[] args) {
+        ajouterNote(12);
+        ajouterNote(15);
+        ajouterNote(18);
+        afficherMoyenne();  // Affiche : Moyenne : 15.00
+    }
+}
+```
+
+---
+
+## 🧪 Exercice 2 (nouveau) : Variable locale dans une méthode `static` — calcul de la puissance
+
+Complète la méthode `static` `calculerPuissance(int base, int exposant)` qui calcule la puissance en utilisant une variable locale `resultat` initialisée à 1, et une boucle `for`.
+
+```java
+public class Exercice2 {
+
+    public static void calculerPuissance(int base, int exposant) {
+        // Déclare resultat = 1
+        // Utilise une boucle for pour multiplier resultat par base exposant fois
+        // Affiche le résultat
+    }
+
+    public static void main(String[] args) {
+        calculerPuissance(2, 3);  // Affiche : 8
+        calculerPuissance(5, 4);  // Affiche : 625
+    }
+}
+```
+
+---
+
+
+## 🧪 Exercice 3 : Variable `static` pour stocker un compteur d’appels
+
+Dans cette classe, crée une variable `static` qui compte le nombre de fois où la méthode `direBonjour` est appelée.
+
+* La méthode `direBonjour` affiche `"Bonjour !"` puis affiche le nombre d’appels effectués.
+
+```java
+public class Exercice3 {
+
+    // Déclare la variable compteur ici
+
+    public static void direBonjour() {
+        // Incrémente compteur, affiche "Bonjour !" et le nombre d'appels
+    }
+
+    public static void main(String[] args) {
+        direBonjour();  // Affiche Bonjour ! Nombre d’appels : 1
+        direBonjour();  // Affiche Bonjour ! Nombre d’appels : 2
+        direBonjour();  // Affiche Bonjour ! Nombre d’appels : 3
+    }
+}
+```
+
+---
 

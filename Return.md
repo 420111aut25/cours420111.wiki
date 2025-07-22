@@ -107,4 +107,73 @@ Ici, `return` permet de **renvoyer des résultats différents** selon la logique
 
 ---
 
-Tu veux aussi une fiche sur la **portée des variables (`scope`)**, ou sur **les paramètres (passage par valeur)** ? Je peux te les préparer aussi !
+# 🔍 Rechercher une valeur dans un tableau
+
+Un **algorithme de recherche** permet de **vérifier si une valeur est présente** dans un tableau.
+
+La **recherche linéaire** (ou **séquentielle**) est la plus simple : on **parcourt chaque élément** du tableau **jusqu’à trouver ce qu’on cherche**.
+
+---
+
+## 🧱 Méthode de recherche simple
+
+```java
+public static boolean contient(int[] tableau, int valeur) {
+    for (int element : tableau) {
+        if (element == valeur) {
+            return true; // Trouvé !
+        }
+    }
+    return false; // Pas trouvé après avoir tout parcouru
+}
+```
+
+---
+
+## 🔎 Exemple d’utilisation
+
+```java
+int[] notes = {12, 15, 8, 17};
+
+System.out.println(contient(notes, 15)); // true
+System.out.println(contient(notes, 20)); // false
+```
+
+---
+
+## 💡 Comment ça marche ?
+
+* On **parcourt chaque élément** du tableau avec une boucle `for-each`
+* Si on trouve la valeur recherchée → `return true`
+* Sinon, une fois la boucle terminée → `return false`
+
+---
+
+## 🎯 Pourquoi `return` est utile ici ?
+
+✅ Il permet de **sortir directement** de la méthode dès qu’on trouve ce qu’on cherche
+✅ Il rend le code **plus lisible** et **plus efficace**
+
+---
+
+## ✏️ Exercice – Retrouver une note
+
+👉 Complète cette méthode pour dire si une **note est présente** dans un tableau :
+
+```java
+public static boolean contientNote(int[] notes, int noteRecherchee) {
+    // Parcourir le tableau
+    // Retourner true si trouvée, sinon false
+}
+```
+
+🔹 Exemple :
+
+```java
+int[] notes = {10, 14, 18};
+
+System.out.println(contientNote(notes, 14)); // true
+System.out.println(contientNote(notes, 9));  // false
+```
+
+---

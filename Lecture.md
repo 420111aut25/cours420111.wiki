@@ -70,3 +70,54 @@ public class LectureFichier {
 * Ferme le scanner après utilisation.
 
 ---
+
+### 📘 **Exercice 1 : Compter les lignes d’un fichier**
+
+**🎯 Objectif :** Lire un fichier texte et compter combien de lignes il contient.
+
+#### 🔧 Consigne :
+
+1. Le programme prend le **nom du fichier** à lire via `new File(...)`.
+2. Il affiche :
+
+   ```
+   Le fichier contient X lignes.
+   ```
+
+🔁 **Bonus** : Affiche un message d’erreur si le fichier est introuvable.
+
+---
+
+### ✂️ **Exercice 2 : Afficher uniquement les lignes non vides**
+
+**🎯 Objectif :** Lire un fichier texte et afficher **seulement les lignes qui ne sont pas vides**.
+
+#### 🔧 Consigne :
+
+1. Parcours le fichier ligne par ligne avec `Scanner`.
+2. Affiche uniquement les lignes dont le contenu n’est **pas vide** (`!ligne.trim().isEmpty()`).
+
+#### Exemple attendu (pour un fichier contenant des lignes vides) :
+
+```
+Bonjour
+Cette ligne est utile
+Fin
+```
+
+---
+
+### 🔍 **Exercice 3 : Recherche d’un mot-clé dans un fichier**
+
+**🎯 Objectif :** Afficher uniquement les lignes contenant un **mot-clé spécifique**.
+
+#### 🔧 Consigne :
+
+1. Le mot-clé est **défini dans le code** (ex. `"important"`).
+2. Si une ligne du fichier contient ce mot, elle est affichée.
+
+> Tu peux utiliser : `ligne.contains("important")`
+
+🔁 **Bonus** : Rends le mot-clé **insensible à la casse** (`toLowerCase()`).
+
+---

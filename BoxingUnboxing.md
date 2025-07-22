@@ -67,6 +67,7 @@ int prim = boxed.intValue();          // Unboxing manuel
 
 ## 7. Attention
 
+
 * Le boxing/unboxing automatique peut créer des **coûts de performance** s’il est fait trop souvent.
 * Toujours préférer les types primitifs quand possible pour optimiser.
 

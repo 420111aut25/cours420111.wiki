@@ -111,3 +111,48 @@ public static double surfaceCercle(double rayon) {
 * Les méthodes rendent ton code **plus clair, plus court et plus facile à maintenir**
 
 ---
+
+### 🧮 Exercice 1 — Doubler un nombre entier
+
+👉 Écris une méthode `doubler` qui prend un entier en paramètre et retourne sa valeur multipliée par 2.
+
+
+🔹 Exemple attendu :
+
+```java
+int x = doubler(9);
+System.out.println("Résultat : " + x); // Résultat : 18
+```
+
+---
+
+### 🎵 Exercice 2 — Chanter une ligne
+
+👉 Crée une méthode `chanterRefrain` qui prend un mot (`String`) et affiche :
+🎶 `[mot], [mot], toujours [mot] !`
+
+
+
+🔹 Exemple attendu :
+
+```java
+chanterRefrain("Java");
+// 🎶 Java, Java, toujours Java !
+```
+
+---
+
+### 📐 Exercice 3 — Calculer l’aire d’un triangle
+
+👉 Écris une méthode `aireTriangle` qui prend deux `double` (base et hauteur), et retourne l’aire du triangle (base × hauteur ÷ 2).
+
+
+
+🔹 Exemple attendu :
+
+```java
+double a = aireTriangle(6.0, 4.0);
+System.out.println("Aire : " + a); // Aire : 12.0
+```
+
+---

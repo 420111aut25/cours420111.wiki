@@ -66,3 +66,43 @@ public class EcritureFichier {
 * Ferme toujours le writer avec `close()`.
 
 ---
+
+### 🧪 Exercice 1 : Écrire un message personnalisé
+
+**Objectif :** Écrire dans un fichier un message composé de plusieurs lignes.
+
+**Consigne :**
+
+* Crée un fichier nommé `message.txt`.
+* Écris 3 lignes contenant un message personnalisé (exemple : ta présentation, ta ville, ton hobby).
+* Ferme le fichier correctement.
+* Gère l’exception si le fichier ne peut pas être créé.
+
+---
+
+### 📝 Exercice 2 : Copier une chaîne de caractères ligne par ligne
+
+**Objectif :** Écrire chaque mot d’une phrase donnée dans un fichier, **un mot par ligne**.
+
+**Consigne :**
+
+* La phrase à écrire est codée en dur dans le programme (ex : `"Java est fun à apprendre"`).
+* Ouvre un fichier `mots.txt`.
+* Écris chaque mot de la phrase sur une ligne séparée.
+* Ferme le fichier correctement.
+
+---
+
+### 🔄 Exercice 3 : Écrire des nombres pairs de 2 à 20
+
+**Objectif :** Écrire dans un fichier la liste des nombres pairs de 2 à 20 inclus.
+
+**Consigne :**
+
+* Ouvre un fichier `nombres_pairs.txt`.
+* Écris chaque nombre pair (2,4,6,…) sur une ligne différente.
+* Ferme le fichier.
+* Gère les exceptions.
+
+---
+

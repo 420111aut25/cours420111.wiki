@@ -73,15 +73,6 @@ int y = (int) x;  // Conversion explicite, décimale perdue
 
 
 
-
-
-
-
-
-OLD NOTES
-
-
-
 # Conversion_des_types
 
 Le terme le plus utilisé pour la technique de conversion est « Casting ».
@@ -141,4 +132,52 @@ Quand on diminue la taille il y a parfois une perte d'information comme si l'on 
 
 - Dans le cas d’une conversion de petit vers grand ➔ on ne fait rien.
 - Dans le cas d’une conversion d’un grand vers un petit ➔ il faut « Caster » la partie droite en type du petit.
+
+
+---
+
+### 🧪 **Exercice 1 : Fusion de types**
+
+**Objectif :** Comprendre la promotion automatique des types.
+
+🧾 **Consignes :**
+
+* Crée une variable `byte` avec une valeur (ex. `byte b = 10;`)
+* Crée une variable `int` et affecte-lui la valeur de `b` (sans cast)
+* Affiche la valeur de l’int
+* Explique dans un commentaire pourquoi ça fonctionne sans cast
+
+🔧 Concepts : conversion **implicite** `byte → int`
+
+---
+
+### ✂️ **Exercice 2 : Tronquage d’un flottant**
+
+**Objectif :** Observer la perte de données lors d’un cast.
+
+🧾 **Consignes :**
+
+* Déclare une variable `double` avec une valeur décimale (ex. `double d = 123.456;`)
+* Caste-la en `int` et stocke le résultat dans une nouvelle variable
+* Affiche les deux valeurs
+* Constate la perte des décimales
+
+🔧 Concepts : conversion **explicite** `double → int`
+
+---
+
+### 🔁 **Exercice 3 : Enchaînement de cast**
+
+**Objectif :** Appliquer plusieurs conversions manuelles successives.
+
+🧾 **Consignes :**
+
+* Déclare une variable `double` avec une valeur (ex. `double x = 1000.99;`)
+* Convertis-la en `float`, puis en `long`, puis en `int`
+* Affiche chaque étape
+* Observe l’évolution de la donnée à chaque cast
+
+🔧 Concepts : conversion **explicite** en chaîne : `double → float → long → int`
+
+---
 

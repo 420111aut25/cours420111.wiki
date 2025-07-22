@@ -16,7 +16,7 @@
 
 - [Variables](variables)
     - [Constantes](constantes)
-    - [Locales/d'instances/classes](localeVSInstances)
+    - [Locales/d'instances/classes](MethodeVSClasse)
 - [Types primitifs](typeprimitifs)
 - [String](String)
     - [Méthodes de String](MethodesString)
@@ -75,10 +75,10 @@
 <details>
     <summary>Fonctions</summary>
 
-- [Fonctions](Fonciton)
-- [Return](Return)
-- [Portée des variables](StaticVInstances)
-- [Paramètres](Paramètres)
+- [Fonctions](Fonction)
+    - [Paramètres](Paramètres)
+    - [Return](Return)
+<!-- - [Portée des variables](StaticVInstance) -->
 
 </details>
 
@@ -92,12 +92,12 @@
 <details>
     <summary>Conversions de types</summary>
 
-- [Implicite vs Explicite](ImpliciteVsExplicite)
 - [Boxing](BoxingUnboxing)
+- [Implicite vs Explicite](ImpliciteVsExplicite)
 
 </details>
 
-- [Arguments]()
+- [Arguments](Arguments)
 
 <details>
     <summary>Fichier</summary>
