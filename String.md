@@ -104,3 +104,109 @@ Votre nom complet contient 12 caractères.
 ---
 
 
+## 🔎 À quoi sert `String.format()` ?
+
+`String.format()` permet de **formater des chaînes de caractères de façon précise**, en insérant des variables dans un modèle (*template*) à l’aide de **spécificateurs** (`%s`, `%d`, `%f`, etc.).
+
+C’est très utile pour :
+
+* éviter les concaténations multiples avec `+`
+* générer du texte **proprement aligné**
+* **formater des nombres** (arrondis, alignements, unités)
+
+---
+
+## ✍️ Syntaxe de base
+
+```java
+String prenom = "Mathieu";
+int points = 42;
+
+String message = String.format("Joueur : %s | Score : %d", prenom, points);
+System.out.println(message);
+// Affiche : Joueur : Mathieu | Score : 42
+```
+
+---
+
+## 📚 Spécificateurs de format les plus utilisés
+
+| Spécificateur | Signification        | Exemple                 |
+| ------------- | -------------------- | ----------------------- |
+| `%s`          | Chaîne de caractères | `"Nom : %s"`            |
+| `%d`          | Entier décimal       | `"Score : %d"`          |
+| `%f`          | Nombre décimal       | `"Poids : %.2f kg"`     |
+| `%%`          | Pourcentage littéral | `"Progression : 100%%"` |
+
+---
+
+## 🔧 Formatage avancé
+
+### 📌 Arrondir un `double` à 2 décimales
+
+```java
+double note = 15.6789;
+String resultat = String.format("Note finale : %.2f / 20", note);
+System.out.println(resultat); // Note finale : 15.68 / 20
+```
+
+---
+
+### 📌 Aligner proprement des colonnes (facture ou tableau)
+
+```java
+String ligne = String.format("%-12s %5d %10.2f", "Stylo", 10, 2.5);
+System.out.println(ligne);
+// Stylo          10       2.50
+```
+
+> 🧩 Explications :
+
+* `%-12s` : chaîne alignée à gauche sur 12 caractères
+* `%5d` : entier aligné à droite sur 5 caractères
+* `%10.2f` : nombre flottant avec 2 décimales sur 10 caractères (à droite)
+
+---
+
+## 🧠 **Exercice – Formatage de profil utilisateur**
+
+### 🎯 Objectif :
+
+Utiliser `String.format()` pour construire une sortie propre et lisible à partir de plusieurs données.
+
+---
+
+### 📝 Consignes :
+
+Crée les variables suivantes :
+
+```java
+String nom = "Julie";
+String ville = "Toulouse";
+int age = 27;
+double taille = 1.72;
+```
+
+Affiche ce message formaté :
+
+```
+Nom    : Julie
+Ville  : Toulouse
+Âge    : 27 ans
+Taille : 1.72 m
+```
+
+> Utilise **`String.format()`** pour aligner les libellés (colonne de gauche) et les valeurs.
+
+---
+
+### 🧩 Astuces :
+
+* `%s` pour les chaînes
+* `%d` pour les entiers
+* `%.2f` pour un `double` avec deux décimales
+* `%-7s` pour aligner les libellés proprement à gauche
+
+---
+
+
