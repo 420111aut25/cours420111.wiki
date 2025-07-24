@@ -13,20 +13,16 @@ Justifie pour chaque déclaration ton choix de type
 
 ```text
 1. La température d’un congélateur : -18
-2. Le nombre d’enfants dans une classe : 28
-3. L’âge d’un arbre centenaire : 103
-4. Une distance interplanétaire en kilomètres : 150000000000L
-5. Le taux de réussite à un examen : 0.987
-6. Une température corporelle : 36.6
-7. Le niveau d’alerte (valeur unique entre ‘A’ et ‘Z’) : 'C'
+2. Une distance interplanétaire en kilomètres : 150000000000L
+3. Le taux de réussite à un examen : 0.987
+4. Le message d’accueil : "Bienvenue sur le système"
+5. Une température corporelle : 36.6
+6. Le niveau d’alerte (valeur unique entre ‘A’ et ‘Z’) : 'C'
+7. L’âge d’un arbre centenaire : 153
 8. La réponse à une question (oui/non) : true
 9. Le nom de la planète : "Terre"
-10. Le message d’accueil : "Bienvenue sur le système"
+10. Le nombre d’enfants dans une classe : 28
 
-🎯 Objectif :  
-- Utilise **le type primitif le plus petit possible** (par exemple : `byte`, `short`, etc.)  
-
-- Utilise une **seule déclaration par ligne**
 
 ```
 
@@ -100,25 +96,15 @@ Justifie pour chaque déclaration ton choix de type
 
 
 
----
-
-
-Voici **5 exercices de concaténation en Java**, progressifs, adaptés à un niveau débutant à intermédiaire. Chaque exercice utilise différentes méthodes de **concaténation de chaînes** (`+`, `.concat()`, `StringBuilder`, etc.).
-
----
-
 ## 💡 Exercices : **Concaténation de chaînes de caractères en Java**
 
 ---
 
 ### 🧪 **Exo 6 – Concaténation simple avec `+`**
 
-Déclare deux variables `String` :
+Enregistre *Alice* et *Durand* dans 2 variables distinctes:
 
-```java
-String prenom = "Alice";
-String nom = "Durand";
-```
+
 
 Crée une troisième variable `nomComplet` qui contient la phrase :
 
@@ -126,7 +112,7 @@ Crée une troisième variable `nomComplet` qui contient la phrase :
 "Bonjour Alice Durand"
 ```
 
-Affiche-la.
+Utilise les 2 variables créés préalablement et affiche-la 3e variable.
 
 ---
 
@@ -136,8 +122,8 @@ Déclare les variables suivantes :
 
 ```java
 String nomProduit = "Clavier";
-int quantite = 5;
-double prixUnitaire = 24.99;
+byte quantite = 5;
+float prixUnitaire = 24.99f;
 ```
 
 Affiche le message suivant en une seule ligne avec concaténation :
@@ -188,9 +174,9 @@ String message = "Chargement terminé à ";
 À partir des éléments suivants :
 
 ```java
-String nom = "Martin";
-int age = 29;
-String ville = "Lyon";
+"Martin"; //prenom
+29; //age
+"Lyon"; //nom
 ```
 
 Construit et affiche la phrase suivante (avec retours à la ligne `\n`) :
