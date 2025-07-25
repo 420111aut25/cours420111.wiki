@@ -13,8 +13,8 @@ Apprendre à manipuler les chaînes de caractères de façon précise avec des *
 
 Déclare une chaîne de caractères :
 
-```java
-String phrase = "Programmation Java";
+```
+Programmation Java
 ```
 
 1. Affiche le nombre de caractères dans la chaîne.
@@ -32,8 +32,8 @@ String phrase = "Programmation Java";
 
 À partir de :
 
-```java
-String mot = "ordinateur";
+```
+ordinateur
 ```
 
 1. Affiche le premier caractère
@@ -46,8 +46,8 @@ String mot = "ordinateur";
 
 Déclare :
 
-```java
-String phrase = "Bienvenue dans le monde Java";
+```
+Bienvenue dans le monde Java
 ```
 
 1. Extrais et affiche "Bienvenue"
@@ -60,8 +60,8 @@ String phrase = "Bienvenue dans le monde Java";
 
 Déclare :
 
-```java
-String texte = "Bonjour Le Monde";
+```
+Bonjour Le Monde
 ```
 
 1. Affiche le texte entièrement en majuscules
@@ -75,8 +75,8 @@ String texte = "Bonjour Le Monde";
 Crée les variables suivantes :
 
 ```java
-String nom = "Léa";
-int age = 23;
+Léa
+23;
 ```
 
 Utilise `String.format()` pour générer cette phrase (sans utiliser `+`) :
@@ -93,25 +93,18 @@ Puis affiche-la.
 
 Déclare :
 
-```java
-String produit = "Disque dur";
-double prix = 129.995678;
+```
+Disque dur
+129.995678;
 ```
 
 Utilise `String.format()` pour afficher :
 
 ```text
-"Le produit Disque dur coûte 130.00€"
+Le produit Disque dur coûte 130.00$
 ```
 
 > ⚠️ Arrondir à **2 chiffres après la virgule**.
-
-Très bien ! Voici **5 exercices plus complexes** autour des chaînes de caractères en Java, qui :
-
-* combinent plusieurs méthodes : `String.format()`, `length()`, `charAt()`, `substring()`, `toUpperCase()`, `toLowerCase()`
-* exigent réflexion et manipulation
-* sont adaptés pour un niveau **intermédiaire à avancé**
-* mettent **l’accent sur `String.format()`** comme demandé
 
 ---
 
@@ -121,7 +114,7 @@ Très bien ! Voici **5 exercices plus complexes** autour des chaînes de carac
 
 ### 🧪 **Exercice 7 – Formatage d’un résumé utilisateur**
 
-Crée un programme qui demande les informations suivantes à l’utilisateur (ou simule-les par des variables) :
+Déclare :
 
 ```java
 String prenom = "julie";
@@ -152,7 +145,7 @@ Ville       : Paris
 À partir de l’adresse suivante :
 
 ```java
-String email = "alexandre.durand@example.com";
+String email = "alexandre.durand@example.com"
 ```
 
 Affiche une version "masquée" :
@@ -175,15 +168,15 @@ a*********@example.com
 À partir des données suivantes :
 
 ```java
-String prenom = "Harry";
-String nom = "Moreau";
+String prenom = "Harry"
+String nom = "Morin"
 int anneeNaissance = 1995;
 ```
 
 Génère un identifiant unique sous cette forme :
 
 ```text
-Identifiant généré : MOREAU_harry95
+Identifiant généré : MORIN_harry95
 ```
 
 > Contraintes :
@@ -200,8 +193,8 @@ Identifiant généré : MOREAU_harry95
 Déclare les variables suivantes :
 
 ```java
-String client = "Nora";
-String produit = "Casque audio";
+String client = "Nora"
+String produit = "Casque audio"
 int quantite = 2;
 double prixUnitaire = 59.99;
 ```
@@ -210,11 +203,11 @@ Affiche une facture formatée :
 
 ```
 Facture
-Client   : Nora
-Produit  : Casque audio
-Quantité : 2
+Client        : Nora
+Produit       : Casque audio
+Quantité      : 2
 Prix unitaire : 59.99 €
-Total HT     : 119.98 €
+Total HT      : 119.98 €
 ```
 
 > Contraintes :

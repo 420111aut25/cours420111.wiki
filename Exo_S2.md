@@ -106,13 +106,13 @@ Enregistre *Alice* et *Durand* dans 2 variables distinctes:
 
 
 
-Crée une troisième variable `nomComplet` qui contient la phrase :
+Utilise les 2 variables créés préalablement pour créer une troisième variable `nomComplet` qui contient la phrase :
 
 ```text
 "Bonjour Alice Durand"
 ```
 
-Utilise les 2 variables créés préalablement et affiche-la 3e variable.
+Affiche-la 3e variable.
 
 ---
 
@@ -129,7 +129,7 @@ float prixUnitaire = 24.99f;
 Affiche le message suivant en une seule ligne avec concaténation :
 
 ```text
-"5 Clavier à 24.99€ l’unité"
+"5 Clavier à 24.99$ l’unité"
 ```
 
 ---
@@ -140,7 +140,7 @@ Utilise `.concat()` pour construire la phrase suivante à partir des morceaux :
 
 ```java
 String a = "Java ";
-String b = "est ";
+String b = "est";
 String c = "super.";
 ```
 
@@ -171,7 +171,7 @@ String message = "Chargement terminé à ";
 
 ### 🧪 **Exo 9 – Concaténation multi-lignes**
 
-À partir des éléments suivants :
+À partir des éléments suivants que vous devez enregistrer dans des variables distinctes:
 
 ```java
 "Martin"; //prenom
