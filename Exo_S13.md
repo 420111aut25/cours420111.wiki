@@ -11,7 +11,7 @@
 Crée un fichier texte `data.txt` contenant plusieurs lignes.
 Écris un programme qui ouvre ce fichier et affiche chaque ligne à la console.
 
----
+--- 
 
 ### 🧪 **Exercice 2 – Compter le nombre de lignes**
 

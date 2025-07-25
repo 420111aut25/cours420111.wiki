@@ -1,12 +1,4 @@
 
-## 🧠 Objectif :
-
-Apprendre à manipuler les chaînes de caractères de façon précise avec des **méthodes standard de `String`**.
-
----
-
-## 💻 Exercices Java
-
 ---
 
 ### 🧪 **Exercice 1 `**
@@ -14,10 +6,10 @@ Apprendre à manipuler les chaînes de caractères de façon précise avec des *
 Déclare une chaîne de caractères :
 
 ```
-Programmation Java
+Programmation Java.
 ```
 
-1. Affiche le nombre de caractères dans la chaîne.
+1. Trouve le nombre de caractères dans la chaîne.
 2. Affiche :
 
    ```text
@@ -38,7 +30,15 @@ ordinateur
 
 1. Affiche le premier caractère
 2. Affiche le dernier caractère 
-3. Affiche le caractère à la position 3
+3. Affiche le caractère à l'index 3
+
+---
+
+```text
+o
+r
+i
+```
 
 ---
 
@@ -55,8 +55,15 @@ Bienvenue dans le monde Java
 3. Extrais les 5 premiers caractères de la phrase et affiche-les
 
 ---
+```
+Bienvenue
+monde Java
+Bienv
+```
 
-### 🧪 **Exercice 4 – `toLowerCase()` et `toUpperCase()`**
+---
+
+### 🧪 **Exercice 4 **
 
 Déclare :
 
@@ -66,11 +73,10 @@ Bonjour Le Monde
 
 1. Affiche le texte entièrement en majuscules
 2. Affiche le texte entièrement en minuscules
-3. Transforme et affiche uniquement la première lettre du mot `"Bonjour"` en minuscule (résultat attendu : `"bonjour"`)
 
 ---
 
-### 🧪 **Exercice 5 – Utilisation de `String.format()`**
+### 🧪 **Exercice 5**
 
 Crée les variables suivantes :
 
@@ -79,7 +85,7 @@ Léa
 23;
 ```
 
-Utilise `String.format()` pour générer cette phrase (sans utiliser `+`) :
+Utilise `String.format()` ou `System.out.printf()` pour générer cette phrase (sans utiliser `+`) :
 
 ```text
 "Léa a 23 ans."
@@ -89,8 +95,7 @@ Puis affiche-la.
 
 ---
 
-### 🧪 **Exercice 6 – Bonus : Formatage avec décimales**
-
+### 🧪 **Exercice 6**
 Déclare :
 
 ```
@@ -108,11 +113,7 @@ Le produit Disque dur coûte 130.00$
 
 ---
 
-## 💻 **Exercices complexes sur les Strings en Java**
-
----
-
-### 🧪 **Exercice 7 – Formatage d’un résumé utilisateur**
+### 🧪 **Exercice 7 **
 
 Déclare :
 
@@ -138,39 +139,17 @@ Ville       : Paris
 * Ville avec première lettre en majuscule
 * Utilise **`String.format()`** pour aligner le tout
 
----
-
-### 🧪 **Exercice 8 – Masquer une adresse email**
-
-À partir de l’adresse suivante :
-
-```java
-String email = "alexandre.durand@example.com"
-```
-
-Affiche une version "masquée" :
-
-```text
-a*********@example.com
-```
-
-> Contraintes :
-
-* Garde la **première lettre** du nom d’utilisateur
-* Remplace le reste avant le `@` par des `*`
-* Ne pas utiliser de boucle
-* Utilise `substring()`, `charAt()`, `length()` et `String.format()` pour le rendu final
 
 ---
 
-### 🧪 **Exercice 9 – Génération d’un identifiant normalisé**
+### 🧪 **Exercice 8**
 
 À partir des données suivantes :
 
 ```java
-String prenom = "Harry"
-String nom = "Morin"
-int anneeNaissance = 1995;
+String prenom = "Harry";
+String nom = "Morin";
+String anneeNaissance = 1995;
 ```
 
 Génère un identifiant unique sous cette forme :
@@ -184,11 +163,11 @@ Identifiant généré : MORIN_harry95
 * Nom en majuscules
 * Prénom en minuscules
 * Les **deux derniers chiffres** de l’année de naissance
-* Utilise **`String.format()`**, `substring()`, `toUpperCase()` et `toLowerCase()`
+
 
 ---
 
-### 🧪 **Exercice 10 – Formater une facture**
+### 🧪 **Exercice 9 – Formater une facture**
 
 Déclare les variables suivantes :
 
@@ -206,13 +185,12 @@ Facture
 Client        : Nora
 Produit       : Casque audio
 Quantité      : 2
-Prix unitaire : 59.99 €
-Total HT      : 119.98 €
+Prix unitaire : 59.99 $
+Total HT      : 119.98 $
 ```
 
 > Contraintes :
 
-* Utilise **`String.format()`** pour aligner proprement les colonnes
 * Calcule le total avec `quantite * prixUnitaire`
 * Affiche le total avec **2 décimales seulement**
 

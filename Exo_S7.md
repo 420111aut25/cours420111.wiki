@@ -789,7 +789,7 @@ java Main start
 ```java
 String commande = args[0];
 ```
-
+ 
 Utilise `switch` pour :
 
 * "start" → Lancement du programme

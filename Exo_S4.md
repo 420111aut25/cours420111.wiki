@@ -207,7 +207,7 @@ Calcule mentalement la valeur de chaque expression suivante :
 
 ---
 
-### 🧪 **Exercice 1 – Conversion implicite (promotion automatique)**
+### 🧪 **Exercice 11 – Conversion implicite (promotion automatique)**
 
 Déclare une variable `int x = 10;`
 Assigne-la à une variable `double` et affiche-la.
@@ -218,7 +218,7 @@ Comprendre qu’un `int` peut être converti en `double` sans cast explicite.
 
 ---
 
-### 🧪 **Exercice 2 – Conversion explicite (cast)**
+### 🧪 **Exercice 12 – Conversion explicite (cast)**
 
 Déclare une variable `double x = 12.9;`
 Convertis-la en `int` en forçant le cast, puis affiche la valeur.
@@ -229,7 +229,7 @@ Observer que la partie décimale est perdue.
 
 ---
 
-### 🧪 **Exercice 3 – Addition avec cast**
+### 🧪 **Exercice 13 – Addition avec cast**
 
 Déclare :
 
@@ -242,7 +242,7 @@ Calcule leur somme **en entier**, puis **en décimal** (2 versions avec cast exp
 
 ---
 
-### 🧪 **Exercice 4 – Conversion de String vers int**
+### 🧪 **Exercice 14 – Conversion de String vers int**
 
 Déclare :
 
@@ -255,7 +255,7 @@ Convertis `texte` en `int`, puis multiplie-le par 2 et affiche le résultat.
 
 ---
 
-### 🧪 **Exercice 5 – Conversion de String vers double**
+### 🧪 **Exercice 15 – Conversion de String vers double**
 
 Déclare :
 
@@ -267,7 +267,7 @@ Convertis cette chaîne en `double`, ajoute-lui `5.50`, puis affiche le total.
 
 ---
 
-### 🧪 **Exercice 6 – Conversion de int vers String**
+### 🧪 **Exercice 16 – Conversion de int vers String**
 
 Déclare un entier `x = 75;`
 Convertis-le en `String`, puis concatène-le avec `" kg"` et affiche le résultat.
@@ -275,7 +275,7 @@ Convertis-le en `String`, puis concatène-le avec `" kg"` et affiche le résulta
 
 ---
 
-### 🧪 **Exercice 7 – Lire un argument en ligne de commande**
+### 🧪 **Exercice 17 – Lire un argument en ligne de commande**
 
 Utilise :
 
@@ -288,7 +288,7 @@ Récupère le premier argument `args[0]` supposé être un prénom, et affiche :
 
 ---
 
-### 🧪 **Exercice 8 – Addition d’arguments numériques**
+### 🧪 **Exercice 18 – Addition d’arguments numériques**
 
 Récupère deux arguments en ligne de commande (`args[0]` et `args[1]`)
 Supposés être des entiers.
@@ -297,14 +297,14 @@ Additionne-les et affiche le résultat.
 
 ---
 
-### 🧪 **Exercice 9 – Moyenne de trois notes passées en arguments**
+### 🧪 **Exercice 19 – Moyenne de trois notes passées en arguments**
 
 Attends 3 arguments (`args[0]`, `args[1]`, `args[2]`), chacun une note sur 20.
 Affiche la moyenne des 3 notes (en `double`, arrondie à 2 décimales).
 
 ---
 
-### 🧪 **Exercice 10 – Vérification d’un âge avec argument**
+### 🧪 **Exercice 20 – Vérification d’un âge avec argument**
 
 Le programme reçoit un argument `args[0]`, supposé être un âge.
 Affiche :

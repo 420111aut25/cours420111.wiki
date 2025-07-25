@@ -11,7 +11,7 @@ Demande à l’utilisateur de saisir son prénom (chaine de caractères) et affi
 `Bonjour, [prénom] !`
 
 ---
-
+ 
 ### 🧪 **Exercice 2 – Lire un entier et afficher son double**
 
 Demande à l’utilisateur de saisir un entier, puis affiche son double.
