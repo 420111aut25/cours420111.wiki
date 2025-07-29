@@ -15,7 +15,7 @@ Demande à l’utilisateur de saisir son prénom (chaine de caractères) et affi
 ### 🧪 **Exercice 2 – Lire un entier et afficher son double**
 
 Demande à l’utilisateur de saisir un entier, puis affiche son double.
-
+ 
 ---
 
 ### 🧪 **Exercice 3 – Lire deux entiers et afficher leur somme**
@@ -163,3 +163,123 @@ Propose ce menu :
 
 ---
 
+# Exo_71
+
+Niveau : 4 ⭐
+
+Créer un menu pour gérer un reçu avec des options pour ajouter ou retirer des items.
+
+**Exercice** :
+- Créez un tableau de `String` pour les noms des plats : `["Crevette", "Salade", "Frite", "Hamburger", "Gâteau"]`.
+- Créez un tableau de `float` pour les prix des plats correspondants : `[8.99, 5.60, 6.40, 10.99, 7.99]`.
+- Implémentez un menu interactif avec les options suivantes :
+  1. Ajouter un item.
+  2. Retirer un item.
+  3. Afficher le reçu (afficher les plats ajoutés et le total).
+  4. Terminer la transaction (Afficher le reçu, écrire un message d'adieu et arrête le programme).
+- À chaque ajout d'item, le prix du plat sera ajouté au total de la facture.
+- À chaque retrait d'item, le prix du plat sera soustrait du total de la facture.
+
+**Exemple de sortie attendue** :
+
+```
+Menu :
+1. Ajouter un item
+2. Retirer un item
+3. Afficher le reçu
+4. Terminer la transaction
+Total de la facture actuelle : 0.00$
+
+Entrez votre choix : 1
+Choisissez un item à ajouter :
+1. Crevette           8.99$
+2. Salade             5.60$
+3. Frite              6.40$
+4. Hamburger         10.99$
+5. Gâteau             7.99$
+
+
+Entrez le numéro de l'item : 1
+Plat ajouté : Crevette
+Total de la facture actuelle : 8.99$
+
+Menu :
+1. Ajouter un item
+2. Retirer un item
+3. Afficher le reçu
+4. Terminer la transaction
+Total de la facture actuelle : 8.99$
+
+Entrez votre choix : 3
+Reçu :
+
+Crevette              8.99$
+---------------------------
+Total                 8.99$
+
+
+Menu :
+1. Ajouter un item
+2. Retirer un item
+3. Afficher le reçu
+4. Terminer la transaction
+Total de la facture actuelle : 8.99$
+
+Entrez votre choix : 4
+
+Crevette              8.99$
+---------------------------
+Total                 8.99$
+
+Merci pour votre visite!
+
+```
+
+---
+
+
+### Exo_55
+
+Niveau : 3 ⭐
+
+**Exercice** :
+
+Vérification de l'année bissextile : Écrivez un programme qui demande à
+l'utilisateur de saisir une année, puis affiche "Année bissextile" si l'année est
+divisible par 4 et non divisible par 100, ou si elle est divisible par 400. Sinon,
+affiche "Année non bissextile".
+
+```
+Entrez une année : 2025
+Année non bissextile
+```
+
+
+
+
+
+hmmmmmmmmmmmmmm
+
+
+
+# Exo_13
+
+Niveau : 6 ⭐
+
+**Exercice** :  
+
+- Supprimer les doublons du tableau suivant en supposant que vous ne savez pas d'avance les valeur dans le tableau: `[5,1,2,2,1,4,5,6,6,7,8]`.
+  - Algorithme :
+    - Pour chaque élément du tableau vérifier s'il est déjà présent dans les indices précédents
+    - S'il n'est pas présent ajouter le dans un nouveau tableau sans doublon
+- Affichez le nouveau tableau
+**Exemple de sortie attendue** :
+```
+[5,1,2,4,6,7,8]
+```
+
+---
+
+
+
+19 - 20 - 33 38

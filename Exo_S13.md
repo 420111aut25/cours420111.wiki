@@ -17,7 +17,7 @@ Crée un fichier texte `data.txt` contenant plusieurs lignes.
 
 Modifie le programme précédent pour compter et afficher le nombre total de lignes dans le fichier.
 
----
+--- 
 
 ### 🧪 **Exercice 3 – Lire un fichier et afficher les lignes contenant un mot**
 
