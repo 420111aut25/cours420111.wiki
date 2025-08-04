@@ -7,8 +7,7 @@
 - [Java](Introduction-à-Java)
 - [Premier programme en Java](Premier-programme-en-Java)
 - [Exécution du code](Exécution-du-code-Java)
-- [Syntaxe, vocabulaire et normes]()
-    - [Commentaires]()
+- [Commentaires](Les-Commentaires-en-Java)
 </details>
 
 <details>
