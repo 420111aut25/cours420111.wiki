@@ -10,12 +10,7 @@
 Demande à l’utilisateur de saisir son prénom (chaine de caractères) et affiche :
 `Bonjour, [prénom] !`
 
----
- 
-### 🧪 **Exercice 2 – Lire un entier et afficher son double**
 
-Demande à l’utilisateur de saisir un entier, puis affiche son double.
- 
 ---
 
 ### 🧪 **Exercice 3 – Lire deux entiers et afficher leur somme**
@@ -30,12 +25,6 @@ Demande à l’utilisateur de saisir un nombre à virgule (double) et affiche ce
 
 ---
 
-### 🧪 **Exercice 5 – Lire un caractère**
-
-Demande à l’utilisateur de saisir un caractère (la première lettre d’un mot) et affiche ce caractère.
-
----
-
 ### 🧪 **Exercice 6 – Lire une phrase complète**
 
 Demande à l’utilisateur de saisir une phrase complète (avec espaces), puis affiche-la.
@@ -44,32 +33,29 @@ Demande à l’utilisateur de saisir une phrase complète (avec espaces), puis a
 
 ### 🧪 **Exercice 7 – Calculer la moyenne de 3 notes**
 
-Demande à l’utilisateur de saisir 3 notes (double), calcule la moyenne et affiche-la arrondie à 2 décimales.
-
----
-
-### 🧪 **Exercice 8 – Vérifier si un nombre est pair**
-
-Demande un entier, puis affiche `"Pair"` si le nombre est pair, sinon `"Impair"`.
-
----
-
-### 🧪 **Exercice 9 – Lire un tableau de 5 entiers**
-
-Demande à l’utilisateur de saisir 5 entiers, stocke-les dans un tableau, puis affiche la somme.
-
----
-
-### 🧪 **Exercice 10 – Lire une chaîne et afficher sa longueur**
-
-Demande à l’utilisateur de saisir une chaîne, puis affiche le nombre de caractères qu’elle contient.
+Demande à l’utilisateur de saisir 3 notes (double) séparées par un espace sur la même ligne, calcule la moyenne et affiche-la arrondie à 2 décimales.
 
 
 ---
 
-# 📋 **Exercices – Menus interactifs en Java**
+### Exo_55
+
+Niveau : 3 ⭐
+
+**Exercice** :
+
+Vérification de l'année bissextile : Écrivez un programme qui demande à
+l'utilisateur de saisir une année, puis affiche "Année bissextile" si l'année est
+divisible par 4 et non divisible par 100, ou si elle est divisible par 400. Sinon,
+affiche "Année non bissextile".
+
+```
+Entrez une année : 2025
+Année non bissextile
+```
 
 ---
+
 
 ### 🧪 **Exercice 1 – Menu simple de salutation**
 
@@ -108,25 +94,6 @@ Si division par zéro, affiche un message d’erreur.
 
 ---
 
-### 🧪 **Exercice 3 – Menu conversion de températures**
-
-Affiche ce menu :
-
-```
-1. Celsius en Fahrenheit  
-2. Fahrenheit en Celsius  
-3. Quitter  
-```
-
-Lis le choix, puis demande la température (double).
-Affiche la conversion correspondante.
-
-Formules :
-
-* C → F : `F = C * 9/5 + 32`
-* F → C : `C = (F - 32) * 5/9`
-
----
 
 ### 🧪 **Exercice 4 – Menu gestion de tableau**
 
@@ -145,23 +112,6 @@ Propose ce menu en boucle jusqu’à ce que l’utilisateur choisisse de quitter
 
 ---
 
-### 🧪 **Exercice 5 – Menu texte avec transformation**
-
-Propose ce menu :
-
-```
-1. Saisir un texte  
-2. Afficher le texte en majuscules  
-3. Afficher le texte en minuscules  
-4. Afficher la longueur du texte  
-5. Quitter  
-```
-
-* L’utilisateur doit d’abord saisir un texte avec le choix 1.
-* Les choix 2 à 4 affichent respectivement la version en majuscule, minuscule, ou la longueur.
-* Si le texte n’est pas encore saisi, affiche un message d’erreur.
-
----
 
 # Exo_71
 
@@ -238,48 +188,6 @@ Merci pour votre visite!
 ---
 
 
-### Exo_55
-
-Niveau : 3 ⭐
-
-**Exercice** :
-
-Vérification de l'année bissextile : Écrivez un programme qui demande à
-l'utilisateur de saisir une année, puis affiche "Année bissextile" si l'année est
-divisible par 4 et non divisible par 100, ou si elle est divisible par 400. Sinon,
-affiche "Année non bissextile".
-
-```
-Entrez une année : 2025
-Année non bissextile
-```
 
 
 
-
-
-hmmmmmmmmmmmmmm
-
-
-
-# Exo_13
-
-Niveau : 6 ⭐
-
-**Exercice** :  
-
-- Supprimer les doublons du tableau suivant en supposant que vous ne savez pas d'avance les valeur dans le tableau: `[5,1,2,2,1,4,5,6,6,7,8]`.
-  - Algorithme :
-    - Pour chaque élément du tableau vérifier s'il est déjà présent dans les indices précédents
-    - S'il n'est pas présent ajouter le dans un nouveau tableau sans doublon
-- Affichez le nouveau tableau
-**Exemple de sortie attendue** :
-```
-[5,1,2,4,6,7,8]
-```
-
----
-
-
-
-19 - 20 - 33 38

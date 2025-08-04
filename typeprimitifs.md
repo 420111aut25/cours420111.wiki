@@ -367,3 +367,125 @@ true
    ```
 
 </details>
+
+Parfait ! Voici une version complète de tes **notes Java** enrichies avec la partie sur `System.out.printf()`, organisée de manière cohérente avec les autres points (`print`, `println`, `\` etc.). Tu pourras l’utiliser comme fiche de révision ou support de cours :
+
+---
+
+## 🖨️ Affichage console en Java
+
+---
+
+### 📌 Objectif général
+
+Le programme affiche un **profil utilisateur formaté** en console, avec :
+
+* le **nom complet**,
+* l’**âge**,
+* et la **ville**.
+
+Le tout est affiché de façon alignée, avec une **mise en forme** propre grâce à `printf()`.
+
+---
+
+### 🧩 1. `System.out.print()` vs `System.out.println()`
+
+| Méthode     | Description                                 |
+| ----------- | ------------------------------------------- |
+| `print()`   | Affiche sans retour à la ligne.             |
+| `println()` | Affiche **et ajoute** un retour à la ligne. |
+
+#### 🧪 Exemple :
+
+```java
+System.out.print("Bonjour ");
+System.out.println("le monde !");
+```
+
+🖥️ **Sortie :**
+
+```
+Bonjour le monde !
+```
+
+---
+
+### 🔹 2. Le caractère d’échappement `\`
+
+Le `\` permet d’insérer des caractères spéciaux dans une chaîne.
+
+| Séquence | Résultat           | Exemple               | Résultat Console |
+| -------- | ------------------ | --------------------- | ---------------- |
+| `\n`     | Saut de ligne      | `"Bonjour\nSalut"`    | Bonjour<br>Salut |
+| `\t`     | Tabulation         | `"Nom\tAge"`          | Nom  Age         |
+| `\"`     | Guillemets doubles | `"Il a dit : \"ok\""` | Il a dit : "ok"  |
+| `\\`     | Backslash          | `"C:\\Users\\Nom"`    | C:\Users\Nom     |
+| `\'`     | Apostrophe         | `'\'`                 | `'`              |
+
+---
+
+### 💡 3. `System.out.printf()` – Affichage formaté
+
+```java
+System.out.printf("""
+    Nom complet  : %s    
+    Âge          : %s    
+    Ville        : %s    
+    """,
+    prenom.substring(0, 1).toUpperCase() + prenom.substring(1) + " " + nom.toUpperCase(),
+    age,
+    ville.substring(0, 1).toUpperCase() + ville.substring(1));
+```
+
+---
+
+#### ✅ Explication ligne par ligne
+
+| Élément                               | Rôle                                                      |
+| ------------------------------------- | --------------------------------------------------------- |
+| `"""` (Text block)                    | Permet un texte **multiligne** propre (Java 15+).         |
+| `%s`                                  | Placeholder pour une **valeur chaîne** (String ou objet). |
+| `prenom.substring(0,1).toUpperCase()` | Met la 1re lettre en majuscule.                           |
+| `nom.toUpperCase()`                   | Nom entièrement en majuscule.                             |
+| `ville.substring(0,1).toUpperCase()`  | Ville avec 1re lettre en majuscule.                       |
+
+> 🧠 Même si `age` est un `int`, `%s` fonctionne grâce à l’**autoboxing**.
+
+---
+
+#### 🖥️ Résultat console attendu
+
+```
+Nom complet  : Julie MARTIN    
+Âge          : 28    
+Ville        : Paris    
+```
+
+---
+
+### 🛠️ Astuce pro : format avancé
+
+Tu peux fixer la **largeur de colonnes** avec :
+
+```java
+System.out.printf("%-15s : %s\n", "Nom", "Alice");
+System.out.printf("%-15s : %d\n", "Âge", 30);
+```
+
+🔎 `%–15s` → champ texte **aligné à gauche** sur **15 caractères**.
+
+---
+
+### ✅ À retenir
+
+| Commande    | Utilité principale                          |
+| ----------- | ------------------------------------------- |
+| `print()`   | Affiche sur la même ligne.                  |
+| `println()` | Affiche puis saute une ligne.               |
+| `\`         | Caractère d’échappement pour mise en forme. |
+| `printf()`  | Affichage **structuré et aligné**.          |
+
+---
+
+Souhaites-tu que je t’en fasse une version **PDF prête à imprimer**, ou une **fiche récap en image** ?
+
