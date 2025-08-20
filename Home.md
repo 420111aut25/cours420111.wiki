@@ -25,7 +25,7 @@
 |Laboratoire 1| 10 % |Semaine x|
 |Laboratoire 2| 10 % |Semaine x|
 |Laboratoire 3| 15 % |Semaine x|
-|Quiz (entre 12 ou 13 quiz) 10 meilleures notes| 15 % |Semaine 2 à 14|
+|Quiz (entre 12 ou 13 quiz) 10 meilleures notes| 10 % |Semaine 2 à 14|
 |Examen 1| 20 % |Semaine x|
 |Examen Final| 30 % |ESO|
 
